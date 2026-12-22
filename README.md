@@ -1,6 +1,6 @@
 # Jannes Fabelwelt
 
-Web-App für iPhone, iPad und Android: 39 Fabelwesen entdecken, vorlesen lassen und ausmalen.
+Web-App für iPhone, iPad und Android: 135 Fabelwesen aus aller Welt entdecken, vorlesen lassen und ausmalen.
 
 ## Auf GitHub Pages veröffentlichen
 
@@ -9,14 +9,21 @@ Web-App für iPhone, iPad und Android: 39 Fabelwesen entdecken, vorlesen lassen 
 3. **Settings > Pages** öffnen, bei *Source* „Deploy from a branch“ wählen, bei *Branch* `main` und `/ (root)`, dann **Save**.
 4. Nach ein paar Minuten steht dort die Adresse, etwa `https://NAME.github.io/fabelwelt/`.
 
+## Neu in Version 2.0
+
+- 96 zusätzliche niedliche Wesen, insgesamt 135 Farbillustrationen und 135 Malvorlagen.
+- Kontinentfilter, alternative Namen in der Suche, Zufallsauswahl und ergänztes Sagenwissen für Erwachsene.
+- Bisherige Malbilder, Favoriten, Entdeckungsfortschritte und Installationseinstellungen bleiben auf demselben Gerät erhalten.
+- Alle 39 bisherigen Motive behalten ihre ursprüngliche Reihenfolge und Dateinamen.
+
 ## Installieren
 
 - **iPhone/iPad:** Adresse in Safari öffnen, Teilen, „Zum Home-Bildschirm“.
 - **Android:** Adresse in Chrome öffnen, „Installieren“ antippen oder Menü (⋮) > „Zum Startbildschirm hinzufügen“.
 
-Beim ersten Öffnen kurz online bleiben, bis alles geladen ist (rund 9 MB). Danach geht es auch offline.
+Beim ersten Öffnen kurz online bleiben, bis alles geladen ist (rund 22 MB). Danach geht es auch offline.
 
 ## Gut zu wissen
 
 - Malbilder, Lieblinge und Entdeckungen liegen nur auf dem jeweiligen Gerät. Beim Löschen der App gehen sie verloren.
-- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v2` > `mobile-v3`), damit die Handys die neuen Dateien laden.
+- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v3` > `mobile-v4`), damit die Handys die neuen Dateien laden.

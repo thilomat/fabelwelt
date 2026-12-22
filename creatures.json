@@ -1,0 +1,2576 @@
+[
+  {
+    "name": "Blumenfee",
+    "group": 0,
+    "danger": 0,
+    "size": "So klein wie ein Schmetterling.",
+    "habitat": "Zwischen duftenden Blumen, auf Wiesen und in bunten Gärten.",
+    "food": "Süßer Blütennektar und winzige Tropfen Morgentau.",
+    "special": "Mit einem leisen Flügelschlag lässt sie Blumen aufblühen.",
+    "origin": "Feen kommen in vielen europäischen Märchen vor. Diese Blumenfee ist eine eigene Fantasiefigur. In Sagen aus vielen Regionen sind Feen mal hilfreiche, mal scheue Naturwesen.",
+    "wonder": "Welche Blume würdest du ihr als Zuhause schenken?",
+    "motion": "fly",
+    "color": "00-color.jpg",
+    "line": "00-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Feenmärchen",
+    "aliases": "Fee;Feen;Blumenfeen"
+  },
+  {
+    "name": "Wichtel",
+    "group": 0,
+    "danger": 0,
+    "size": "Ungefähr so groß wie deine Hand.",
+    "habitat": "In Wurzelhöhlen und kleinen Häuschen unter Pilzen.",
+    "food": "Beeren, Nüsse und winzige Honigbrote.",
+    "special": "Wichtel können aus kleinen Zweigen und Blättern wunderschöne Dinge bauen.",
+    "origin": "Wichtel sind besonders aus nordischen und mitteleuropäischen Geschichten bekannt. Wichtel ähneln manchen Hausgeistern, aber Brownie, Nisse und Heinzelmännchen haben jeweils eigene Geschichten.",
+    "wonder": "Was könnte in seinem kleinen Rucksack sein?",
+    "motion": "land",
+    "color": "01-color.jpg",
+    "line": "01-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nord- und Mitteleuropa",
+    "aliases": "Wichtel;Hausgeist"
+  },
+  {
+    "name": "Kobold",
+    "group": 0,
+    "danger": 1,
+    "size": "So groß wie ein Kuscheltier.",
+    "habitat": "In alten Baumstämmen, Dachböden oder versteckten Ecken.",
+    "food": "Äpfel, Pilze und ein Stückchen Kuchen.",
+    "special": "Er liebt harmlose Streiche und versteckt manchmal einen Gegenstand.",
+    "origin": "Kobolde gehören zu vielen deutschen und europäischen Sagen. Kobolde sind oft kleine Trickster.",
+    "wonder": "Was würde dieser kleine Spaßvogel wohl verstecken?",
+    "motion": "land",
+    "color": "02-color.jpg",
+    "line": "02-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Mitteleuropa",
+    "aliases": "Kobold;Kobolde"
+  },
+  {
+    "name": "Wolpertinger",
+    "group": 0,
+    "danger": 0,
+    "size": "Etwa so groß wie ein Kaninchen.",
+    "habitat": "In den Wäldern und auf den Wiesen der Berge.",
+    "food": "Kräuter, Karotten und Waldbeeren.",
+    "special": "Er hat Merkmale von verschiedenen Tieren und kann in unserer Geschichte kleine Hüpfflüge machen.",
+    "origin": "Der Wolpertinger ist ein Fabeltier aus Bayern und dem Alpenraum. Die Mischtiere aus regionalen Geschichten können ganz verschieden aussehen.",
+    "wonder": "Welche drei Tiermerkmale entdeckst du?",
+    "motion": "hop",
+    "color": "03-color.jpg",
+    "line": "03-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Bayern und Alpenraum",
+    "aliases": "Wolpertinger"
+  },
+  {
+    "name": "Taschendrache",
+    "group": 0,
+    "danger": 0,
+    "size": "Passt zusammengerollt in eine große Tasche.",
+    "habitat": "In gemütlichen Moosnestern und warmen Felsspalten.",
+    "food": "Süße Früchte und knusprige Nüsse.",
+    "special": "Er pustet kleine, ungefährliche Zauberfunken, wenn er sich freut. Sein Ei glänzt wie ein Edelstein.",
+    "origin": "Eine frei erfundene Mini-Drachenart für dieses Buch. Diese Mini-Drachenart ist für unsere Fabelwelt erfunden.",
+    "wonder": "Welche Farbe hätten seine Zauberfunken?",
+    "motion": "fly",
+    "color": "04-color.jpg",
+    "line": "04-line.png",
+    "regions": [
+      "Fantasiewelt"
+    ],
+    "culture": "Jannes eigene Fantasiewelt",
+    "aliases": "Drache;Minidrache"
+  },
+  {
+    "name": "Glühwürmchenfee",
+    "group": 0,
+    "danger": 0,
+    "size": "Kaum größer als ein Glühwürmchen.",
+    "habitat": "Auf Blumenwiesen und in stillen, warmen Sommernächten.",
+    "food": "Nektar und süße Tautropfen.",
+    "special": "Ihr Licht leuchtet wie eine winzige Laterne, wenn es dunkel wird.",
+    "origin": "Ein eigenes Fantasiewesen, angeregt von Feenmärchen und Glühwürmchen. Eine frei erfundene Verwandte der Blumenfee.",
+    "wonder": "Wie viele kleine Lichter kannst du dir auf einer Wiese vorstellen?",
+    "motion": "fly",
+    "color": "05-color.jpg",
+    "line": "05-line.png",
+    "regions": [
+      "Fantasiewelt"
+    ],
+    "culture": "Jannes eigene Fantasiewelt",
+    "aliases": "Fee;Lichtfee"
+  },
+  {
+    "name": "Moosmännchen",
+    "group": 0,
+    "danger": 0,
+    "size": "So hoch wie ein kleiner Pilz.",
+    "habitat": "Auf weichen Moosflächen im feuchten Wald.",
+    "food": "Beeren, Samen und Tau.",
+    "special": "Es kann sich so gut zwischen Blättern verstecken, dass es fast unsichtbar wird.",
+    "origin": "Von europäischen Waldgeistergeschichten inspirierte Fantasiefigur. Inspiriert von Waldgeistern: Die Figur selbst ist erfunden.",
+    "wonder": "Welche Farben braucht es, um sich im Wald zu verstecken?",
+    "motion": "land",
+    "color": "06-color.jpg",
+    "line": "06-line.png",
+    "regions": [
+      "Fantasiewelt"
+    ],
+    "culture": "Jannes eigene Fantasiewelt",
+    "aliases": "Waldgeist;Naturgeist"
+  },
+  {
+    "name": "Irrlicht",
+    "group": 0,
+    "danger": 1,
+    "size": "Ein Lichtpünktchen wie eine kleine Laterne.",
+    "habitat": "Über verwunschenen Tümpeln und feuchten Wiesen.",
+    "food": "In unserer Geschichte sammelt es Mondschein.",
+    "special": "Es tanzt über der Wiese. Man schaut ihm lieber vom sicheren Weg aus zu.",
+    "origin": "Irrlichter kommen in alten europäischen Geschichten über geheimnisvolle Lichter vor. Alte Geschichten erklären geheimnisvolle Lichter an Mooren und feuchten Orten.",
+    "wonder": "Kannst du mit dem Finger eine tanzende Lichtspur malen?",
+    "motion": "fly",
+    "color": "07-color.jpg",
+    "line": "07-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Volksgeschichten",
+    "aliases": "Irrlichter;Lichtgeist"
+  },
+  {
+    "name": "Alraunenmännchen",
+    "group": 0,
+    "danger": 1,
+    "size": "So klein wie eine große Möhre.",
+    "habitat": "Unter der Erde in einem verzauberten Kräutergarten.",
+    "food": "Regenwasser und die Wärme der Sonne.",
+    "special": "Seine grünen Blätter wachsen wie eine lustige Frisur.",
+    "origin": "Alraunen sind Pflanzen, um die sich alte Sagen ranken. Unser Männchen ist erfunden. Alraune ist tatsächlich eine Pflanze; unser Männchen ist ein erfundenes Fabelwesen.",
+    "wonder": "Welche Blätterfrisur würdest du ihm malen?",
+    "motion": "land",
+    "color": "08-color.jpg",
+    "line": "08-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Pflanzensagen",
+    "aliases": "Alraune;Mandragora"
+  },
+  {
+    "name": "Phönix",
+    "group": 1,
+    "danger": 0,
+    "size": "So groß wie ein großer Papagei.",
+    "habitat": "In warmen Bergen und auf sonnigen Felsen.",
+    "food": "Sonnenreife Früchte und in unserer Welt goldenes Sonnenlicht.",
+    "special": "Der Zaubervogel kann nach langer Zeit wieder jung werden und neu beginnen.",
+    "origin": "Feuervögel und der Phönix sind in vielen alten Kulturen bekannt. Die antike Phönixtradition ist mit Erneuerung verbunden; der ägyptische Benu-Vogel ist eine verwandte, aber nicht identische Gestalt. Fenghuang und Simurgh haben eigene Geschichten.",
+    "wonder": "Wie sehen seine Federn im Sonnenuntergang aus?",
+    "motion": "fly",
+    "color": "09-color.jpg",
+    "line": "09-line.png",
+    "regions": [
+      "Europa",
+      "Afrika"
+    ],
+    "culture": "Antike Mittelmeerwelt und Ägypten",
+    "aliases": "Phoenix;Feuervogel"
+  },
+  {
+    "name": "Kitsune",
+    "group": 1,
+    "danger": 1,
+    "size": "So groß wie ein Fuchs.",
+    "habitat": "In verwunschenen Wäldern und zwischen alten Schreinen.",
+    "food": "Beeren und kleine Leckerbissen aus der Fantasiewelt.",
+    "special": "Der magische Fuchs kann seine Gestalt verändern. Manche haben bis zu neun Schwänze.",
+    "origin": "Kitsune sind Fuchsfiguren aus japanischen Geschichten und Überlieferungen. Kitsune heißt Fuchs. Fuchsgeister können sich in Sagen verwandeln und haben manchmal mehrere Schwänze. Manche gelten als hilfreiche Boten der Gottheit Inari; wilde Kitsune können Streiche spielen. Gumiho ist eine eigene koreanische Figur.",
+    "wonder": "Wie viele Schwänze entdeckst du?",
+    "motion": "hop",
+    "color": "10-color.jpg",
+    "line": "10-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan",
+    "aliases": "Zenko;Zenko-Kitsune;Nōkitsune;Nokitsune;Fuchsgeist"
+  },
+  {
+    "name": "Feuersalamander",
+    "group": 1,
+    "danger": 1,
+    "size": "Etwa so lang wie ein Unterarm.",
+    "habitat": "Bei warmen Vulkanfelsen und magischen Feuerstellen.",
+    "food": "Kleine Zauberinsekten und warme Früchte.",
+    "special": "Anders als echte Salamander fühlt sich dieser magische Salamander in Zauberflammen wohl.",
+    "origin": "In alten europäischen Erzählungen gilt der Salamander als Feuerwesen. Diese Variante ist magisch. Sagen über Salamander entstanden aus dem alten Glauben, sie seien mit Feuer verbunden; echte Salamander sind Tiere und brauchen Schutz.",
+    "wonder": "Welche warmen Farben möchtest du für seine Flecken verwenden?",
+    "motion": "land",
+    "color": "11-color.jpg",
+    "line": "11-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Feuersagen",
+    "aliases": "Salamander;Feuerwesen"
+  },
+  {
+    "name": "Waldgnom",
+    "group": 1,
+    "danger": 0,
+    "size": "So groß wie ein kleiner Hocker.",
+    "habitat": "Unter Bäumen, in Wurzelhöhlen und Pilzhäuschen.",
+    "food": "Nüsse, Brot und Waldbeeren.",
+    "special": "Er kennt beinahe jedes Blatt und jede Baumwurzel in seinem Wald.",
+    "origin": "Gnome sind aus europäischen Fantasie- und Naturgeistergeschichten bekannt. Gnome werden häufig mit Erde, Wurzeln und versteckten Schätzen verbunden.",
+    "wonder": "Was würdest du mit ihm im Wald entdecken?",
+    "motion": "land",
+    "color": "12-color.jpg",
+    "line": "12-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Naturgeistgeschichten",
+    "aliases": "Gnom;Gnome"
+  },
+  {
+    "name": "Mondhase",
+    "group": 1,
+    "danger": 0,
+    "size": "So groß wie ein Kaninchen.",
+    "habitat": "In einem silbernen Zaubergarten auf dem Mond.",
+    "food": "Sternenbeeren und Mondkräuter.",
+    "special": "Sein Fell schimmert im Mondlicht.",
+    "origin": "Geschichten vom Hasen auf dem Mond gibt es unter anderem in China und Japan. Die Flecken auf dem Mond erinnern manche Menschen an einen Hasen. Auch in verschiedenen anderen Kulturen gibt es Mondhasengeschichten.",
+    "wonder": "Was könnte auf dem Mond wachsen?",
+    "motion": "hop",
+    "color": "13-color.jpg",
+    "line": "13-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Ostasien, besonders China und Japan",
+    "aliases": "Mondkaninchen;Mondhase"
+  },
+  {
+    "name": "Elfe",
+    "group": 1,
+    "danger": 0,
+    "size": "So groß wie ein kleines Kind.",
+    "habitat": "In lichten Wäldern, zwischen Farnen und Blumen.",
+    "food": "Nüsse, Früchte und Kräutertee.",
+    "special": "Sie versteht in unserer Geschichte die Sprache der Waldtiere.",
+    "origin": "Elfen treten in vielen nord- und mitteleuropäischen Sagen auf. Nordische Texte kennen leuchtende Elfen, auch Lichtelfen genannt. Unsere Waldelfe ist davon frei inspiriert.",
+    "wonder": "Mit welchem Waldtier würde sie sich zuerst unterhalten?",
+    "motion": "land",
+    "color": "14-color.jpg",
+    "line": "14-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nordische und mitteleuropäische Sagen",
+    "aliases": "Lichtelf;Lichtelfe;Lichtelfen;Elfen"
+  },
+  {
+    "name": "Kappa",
+    "group": 1,
+    "danger": 1,
+    "size": "Etwa so groß wie ein kleiner Hund.",
+    "habitat": "In Flüssen und Tümpeln Japans.",
+    "food": "Besonders gern Gurken, in unserem Buch auch Wasserpflanzen.",
+    "special": "Auf seinem Kopf trägt er eine kleine Mulde mit Wasser.",
+    "origin": "Kappa sind Wasserwesen aus japanischen Volksgeschichten. Unser Kappa ist freundlich und scheu. Kappa tragen in vielen Geschichten eine kleine Wassermulde auf dem Kopf und erinnern an Vorsicht am Wasser.",
+    "wonder": "Wie würdest du seinen kleinen Teich gestalten?",
+    "motion": "swim",
+    "color": "15-color.jpg",
+    "line": "15-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan",
+    "aliases": "Kappa;Flussgeist"
+  },
+  {
+    "name": "Basilisk",
+    "group": 1,
+    "danger": 2,
+    "size": "So groß wie eine Eidechse oder ein kleines Huhn.",
+    "habitat": "In sonnigen Felshöhlen und alten Gärten.",
+    "food": "In unserer Welt kleine Zauberinsekten und Beeren.",
+    "special": "In alten Sagen hat er einen sehr mächtigen Blick. Unser Basilisk zaubert damit glänzende Steine.",
+    "origin": "Der Basilisk gehört zu den Fabeltieren aus antiken und mittelalterlichen Geschichten. Antike und mittelalterliche Texte schildern unterschiedliche Basilisken. Der Basilisco Chilote besitzt eine eigene regionale Sage.",
+    "wonder": "Wie viele glitzernde Zaubersteine könnte er sammeln?",
+    "motion": "land",
+    "color": "16-color.jpg",
+    "line": "16-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Antike und mittelalterliche Geschichten",
+    "aliases": "Basilisk;Königsschlange"
+  },
+  {
+    "name": "Grimalkin",
+    "group": 1,
+    "danger": 1,
+    "size": "So groß wie eine Hauskatze.",
+    "habitat": "In gemütlichen Zauberhäusern und auf sonnigen Fensterbänken.",
+    "food": "Katzenfutter aus der Fantasiewelt und kleine Fischhäppchen.",
+    "special": "Beim Schnurren entstehen kleine Sternchen.",
+    "origin": "Grimalkin ist ein alter englischer Katzenname, der auch in magischen Geschichten vorkommt. Der alte Name wird in Magie- und Katzengeschichten verwendet.",
+    "wonder": "Wo wäre ihr liebster Schlafplatz?",
+    "motion": "land",
+    "color": "17-color.jpg",
+    "line": "17-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "England und fantastische Katzenmärchen",
+    "aliases": "Grimalkin;Zauberkatze"
+  },
+  {
+    "name": "Einhorn",
+    "group": 2,
+    "danger": 0,
+    "size": "So groß wie ein Pferd.",
+    "habitat": "Auf Blumenwiesen und in geheimen Zauberwäldern.",
+    "food": "Gräser, Kräuter, Beeren und Äpfel.",
+    "special": "Seinem Horn werden in Geschichten magische und heilende Kräfte zugeschrieben.",
+    "origin": "Einhorn-Geschichten sind seit langer Zeit in Europa und anderen Regionen bekannt. In europäischen Geschichten steht das Einhorn häufig für Reinheit und besondere Sanftheit. Qilin ist nicht einfach das chinesische Einhorn, sondern besitzt eine eigene Tradition.",
+    "wonder": "Welche Farbe soll seine Mähne haben?",
+    "motion": "hop",
+    "color": "18-color.jpg",
+    "line": "18-line.png",
+    "regions": [
+      "Europa",
+      "Asien"
+    ],
+    "culture": "Europa und alte Überlieferungen weiterer Regionen",
+    "aliases": "Einhorn;Unicorn"
+  },
+  {
+    "name": "Pegasus",
+    "group": 2,
+    "danger": 0,
+    "size": "Ein Pferd mit großen Flügeln.",
+    "habitat": "Auf Bergwiesen und zwischen weichen Wolken.",
+    "food": "Frisches Gras, Äpfel und Karotten.",
+    "special": "Er kann hoch über die Berge fliegen und in Wolken baden.",
+    "origin": "Pegasus ist das berühmte Flügelpferd der griechischen Mythologie. Pegasus ist ein geflügeltes Pferd aus griechischen Mythen.",
+    "wonder": "Wohin würdest du mit Pegasus fliegen?",
+    "motion": "fly",
+    "color": "19-color.jpg",
+    "line": "19-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "Pegasus;Flügelpferd"
+  },
+  {
+    "name": "Meerjungfrau",
+    "group": 2,
+    "danger": 0,
+    "size": "Ungefähr so groß wie ein Mensch.",
+    "habitat": "In Korallenriffen, geheimen Buchten und unter dem Meeresspiegel.",
+    "food": "In unserer Welt Meeresalgen, Muscheln und Meeresfrüchte.",
+    "special": "Ihr Fischschwanz hilft ihr beim Tauchen. Sie kann unter Wasser singen.",
+    "origin": "Meerjungfrauen kommen in Geschichten aus vielen Küstenregionen der Welt vor. Wasserfrauen haben ganz unterschiedliche Geschichten: Iara lebt in brasilianischen Flussgeschichten, Selkies können Robbengestalt annehmen.",
+    "wonder": "Welche Schätze könnte sie unter Wasser finden?",
+    "motion": "swim",
+    "color": "20-color.jpg",
+    "line": "20-line.png",
+    "regions": [
+      "Europa",
+      "Amerika",
+      "Asien",
+      "Afrika",
+      "Ozeanien"
+    ],
+    "culture": "Küsten- und Wassergeschichten vieler Kulturen",
+    "aliases": "Meerfrau;Wasserfrau;Nixe;Mermaid"
+  },
+  {
+    "name": "Zentaur",
+    "group": 2,
+    "danger": 1,
+    "size": "Etwa so groß wie ein Mensch auf einem Pferd.",
+    "habitat": "Auf weiten Wiesen und in alten Bergwäldern.",
+    "food": "Früchte, Getreide, Kräuter und Gemüse.",
+    "special": "Er hat den Oberkörper eines Menschen und den Körper eines Pferdes.",
+    "origin": "Zentauren stammen aus der griechischen Mythologie. Das Mischwesen vereint Mensch und Pferd.",
+    "wonder": "Wobei könnte ihm sein Pferdekörper helfen?",
+    "motion": "hop",
+    "color": "21-color.jpg",
+    "line": "21-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "Kentaur;Zentaur"
+  },
+  {
+    "name": "Faun",
+    "group": 2,
+    "danger": 1,
+    "size": "So groß wie ein kleiner Mensch.",
+    "habitat": "Im Wald, auf Lichtungen und auf grünen Hügeln.",
+    "food": "Beeren, Nüsse und süße Früchte.",
+    "special": "Mit seinen Ziegenbeinen kann er besonders gut hüpfen. Er liebt Musik.",
+    "origin": "Faune sind Naturwesen aus der römischen Mythologie. Faune sind Naturwesen in römischen Geschichten.",
+    "wonder": "Welches Lied würde er auf seiner Flöte spielen?",
+    "motion": "hop",
+    "color": "22-color.jpg",
+    "line": "22-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Römische Mythologie",
+    "aliases": "Faun;Faune"
+  },
+  {
+    "name": "Yeti",
+    "group": 2,
+    "danger": 1,
+    "size": "Größer als ein erwachsener Mensch.",
+    "habitat": "Im verschneiten Himalaya und in warmen Schneehöhlen.",
+    "food": "In unserer Geschichte Wurzeln, Beeren und warme Suppe.",
+    "special": "Sein dickes Fell hält ihn bei eisiger Kälte schön warm.",
+    "origin": "Der Yeti ist ein sagenhaftes Bergwesen aus der Himalaya-Region. Ein moderner Kryptid und Sagenwesen der Himalaya-Region; kein wissenschaftlich nachgewiesenes Tier.",
+    "wonder": "Welche Fußspuren würde er im Schnee hinterlassen?",
+    "motion": "land",
+    "color": "23-color.jpg",
+    "line": "23-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Himalaya",
+    "aliases": "Schneemensch;Abominable Snowman"
+  },
+  {
+    "name": "Selkie",
+    "group": 2,
+    "danger": 0,
+    "size": "Etwa so groß wie eine Robbe.",
+    "habitat": "An felsigen Küsten und im kühlen Meer.",
+    "food": "Fisch und kleine Meeresbewohner.",
+    "special": "In Sagen kann ein Selkie sein Robbenfell ablegen und Menschengestalt annehmen.",
+    "origin": "Selkies kommen besonders in schottischen und irischen Küstengeschichten vor. Selkies verwandeln sich in Küstengeschichten zwischen Robbe und Mensch.",
+    "wonder": "Wie fühlt sich wohl das magische Robbenfell an?",
+    "motion": "swim",
+    "color": "24-color.jpg",
+    "line": "24-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Schottland und Irland",
+    "aliases": "Selkie;Robbenfrau;Robbenmann"
+  },
+  {
+    "name": "Sphinx",
+    "group": 2,
+    "danger": 1,
+    "size": "So groß wie ein Löwe.",
+    "habitat": "In alten Tempelgärten und sonnigen Wüsten.",
+    "food": "In unserem Zauberland Früchte und magische Sternenkekse.",
+    "special": "Die Sphinx verbindet Merkmale von Löwe und Mensch. Unser Rätsellöwe liebt Fragen.",
+    "origin": "Sphinxe gibt es unter anderem in der ägyptischen und griechischen Mythologie. Die ägyptische Sphinx ist häufig eine Schutz- und Herrschaftsfigur; die griechische Sphinx ist für ein Rätsel bekannt. Unsere Figur verbindet Merkmale.",
+    "wonder": "Kannst du dir ein Rätsel für die Sphinx ausdenken?",
+    "motion": "land",
+    "color": "25-color.jpg",
+    "line": "25-line.png",
+    "regions": [
+      "Afrika",
+      "Europa"
+    ],
+    "culture": "Altes Ägypten und griechische Mythologie",
+    "aliases": "Sphinx;Sphynx"
+  },
+  {
+    "name": "Qilin",
+    "group": 2,
+    "danger": 0,
+    "size": "So groß wie ein Hirsch oder Pferd.",
+    "habitat": "In himmlischen Gärten und friedlichen Wäldern.",
+    "food": "Weiche Kräuter, Blätter und magische Früchte.",
+    "special": "Es gilt als friedliches Glückswesen und bringt in Geschichten gute Zeichen.",
+    "origin": "Das Qilin ist ein sagenhaftes Wesen aus China und Ostasien. In chinesischen Geschichten steht das Qilin für Frieden, Güte und glückliche Zeichen. Es gilt in vielen Erzählungen als besonders sanft.",
+    "wonder": "Wie würde ein Tier aussehen, das Glück bringt?",
+    "motion": "hop",
+    "color": "26-color.jpg",
+    "line": "26-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "China und Ostasien",
+    "aliases": "Qilin;Kirin;chinesisches Glückswesen"
+  },
+  {
+    "name": "Greif",
+    "group": 3,
+    "danger": 2,
+    "size": "So groß wie ein Pferd mit riesigen Flügeln.",
+    "habitat": "Auf hohen Felsen und in großen Bergnestern.",
+    "food": "In unserer Welt Fische und magische Waldfrüchte.",
+    "special": "Er vereint die Kraft eines Löwen mit den Flügeln und dem Blick eines Adlers.",
+    "origin": "Greife sind aus alten Geschichten und Bildern Europas und Asiens bekannt. Greife verbinden Löwenkörper und Adlermerkmale.",
+    "wonder": "Was könnte er von ganz oben entdecken?",
+    "motion": "fly",
+    "color": "27-color.jpg",
+    "line": "27-line.png",
+    "regions": [
+      "Europa",
+      "Asien"
+    ],
+    "culture": "Antike Überlieferungen in Europa und Westasien",
+    "aliases": "Greif;Griffin"
+  },
+  {
+    "name": "Hippogreif",
+    "group": 3,
+    "danger": 1,
+    "size": "Ein großes Flügelwesen mit Pferdehinterkörper.",
+    "habitat": "Auf Bergwiesen und einsamen Felsplateaus.",
+    "food": "Gräser, Früchte und Zauberfische.",
+    "special": "Vorne erinnert er an einen Adler, hinten an ein Pferd. Er ist ein schneller Flieger.",
+    "origin": "Der Hippogreif ist aus europäischen fantastischen Erzählungen bekannt. Hippogreife verbinden Greif und Pferd und stammen aus literarischen Fantasiegeschichten.",
+    "wonder": "Welche Tiere erkennst du in ihm?",
+    "motion": "fly",
+    "color": "28-color.jpg",
+    "line": "28-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische literarische Fantasie",
+    "aliases": "Hippogreif;Hippogriff"
+  },
+  {
+    "name": "Feuerdrache",
+    "group": 3,
+    "danger": 3,
+    "size": "So groß wie ein kleines Haus.",
+    "habitat": "In warmen Berghöhlen und bei Vulkanen.",
+    "food": "In unserer Welt große Früchte und magische Glutbeeren.",
+    "special": "Er kann Zauberfeuer pusten und liebt magische, warme Orte. Besucher lassen ihm viel Platz.",
+    "origin": "Feuerspeiende Drachen sind aus vielen europäischen Sagen und Märchen bekannt. Drachen haben in verschiedenen Regionen ganz unterschiedliche Eigenschaften.",
+    "wonder": "Wie würde sein gemütliches Drachennest aussehen?",
+    "motion": "fly",
+    "color": "29-color.jpg",
+    "line": "29-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Europäische Drachenmärchen",
+    "aliases": "Drache;Feuerdrache;Lindwurm"
+  },
+  {
+    "name": "Eisdrache",
+    "group": 3,
+    "danger": 2,
+    "size": "So groß wie ein kleines Haus.",
+    "habitat": "In Schneelandschaften, Eishöhlen und hohen Bergen.",
+    "food": "Eisbeeren und in unserer Geschichte kühle Zauberfrüchte.",
+    "special": "Sein Atem lässt im Fantasieland hübsche Schneeflocken entstehen. Seine Eier schimmern eisblau.",
+    "origin": "Eine moderne Fantasie-Drachenart für diese magische Welt. Ein frei erfundener Winterdrache.",
+    "wonder": "Welche Eiskristalle könnte er in die Luft zaubern?",
+    "motion": "fly",
+    "color": "30-color.jpg",
+    "line": "30-line.png",
+    "regions": [
+      "Fantasiewelt"
+    ],
+    "culture": "Jannes eigene Fantasiewelt",
+    "aliases": "Eisdrache;Schneedrache"
+  },
+  {
+    "name": "Chinesischer Himmelsdrache",
+    "group": 3,
+    "danger": 0,
+    "size": "So lang wie mehrere Autos.",
+    "habitat": "Zwischen Wolken, Flüssen und himmlischen Palästen.",
+    "food": "In unserer Fantasiewelt Wolkentau und magische Früchte.",
+    "special": "Er kann ohne Flügel durch die Wolken gleiten und gilt oft als Glücksbringer.",
+    "origin": "Chinesische Drachen sind wichtige Gestalten chinesischer Überlieferungen, oft mit Wasser und Regen verbunden. Long ist der chinesische Drache und wird vielfach mit Wasser, Regen und Wohlergehen verbunden. Er hat eine eigene Tradition gegenüber europäischen Drachen.",
+    "wonder": "Welche Wolkenformen kann er wohl machen?",
+    "motion": "fly",
+    "color": "31-color.jpg",
+    "line": "31-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "China",
+    "aliases": "Long;Lóng;Lung;chinesischer Drache;Himmelsdrache"
+  },
+  {
+    "name": "Baumriese",
+    "group": 3,
+    "danger": 0,
+    "size": "So hoch wie ein großer Baum.",
+    "habitat": "In uralten Zauberwäldern.",
+    "food": "Sonnenlicht, Wasser und Nährstoffe aus der Erde.",
+    "special": "Seine Äste bieten Vögeln ein Zuhause. In unserer Welt kann er langsam spazieren.",
+    "origin": "Eine eigene Fantasiefigur, angelehnt an Geschichten über lebende Bäume. Ein eigenes Fantasiewesen nach Motiven lebender Bäume.",
+    "wonder": "Wer könnte alles in seinen Zweigen wohnen?",
+    "motion": "land",
+    "color": "32-color.jpg",
+    "line": "32-line.png",
+    "regions": [
+      "Fantasiewelt"
+    ],
+    "culture": "Jannes eigene Fantasiewelt",
+    "aliases": "Baumriese;Baumgeist"
+  },
+  {
+    "name": "Bergtroll",
+    "group": 3,
+    "danger": 2,
+    "size": "So groß wie ein kleines Haus.",
+    "habitat": "In Steingrotten und zwischen mächtigen Bergen.",
+    "food": "Riesige Pilze, Wurzeln und Bergbeeren.",
+    "special": "Er ist sehr kräftig und sieht fast wie ein Felsen aus. Wenn er schläft, schnarcht er leise wie Wind.",
+    "origin": "Trolle sind bekannte Wesen in nordischen Märchen und Sagen. Trolle kommen in vielen Gestalten vor, von kleinen bis riesigen Figuren.",
+    "wonder": "Welche Steine würde er sammeln?",
+    "motion": "land",
+    "color": "33-color.jpg",
+    "line": "33-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nordische Märchen",
+    "aliases": "Troll;Bergtroll"
+  },
+  {
+    "name": "Zyklop",
+    "group": 3,
+    "danger": 2,
+    "size": "Ein Riese, größer als ein Mensch.",
+    "habitat": "In Bergtälern und großen gemütlichen Höhlen.",
+    "food": "Große Brote, Obst und Gemüse.",
+    "special": "Er hat ein großes Auge. Unser Zyklop ist ein freundlicher, sehr kräftiger Baumeister.",
+    "origin": "Zyklopen sind einäugige Riesen aus der griechischen Mythologie. Die großen Zyklopen haben ein Auge.",
+    "wonder": "Was könnte er aus großen Steinen bauen?",
+    "motion": "land",
+    "color": "34-color.jpg",
+    "line": "34-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "Zyklop;Kyklop;Zyklopen"
+  },
+  {
+    "name": "Nessie",
+    "group": 3,
+    "danger": 0,
+    "size": "So lang wie ein großes Boot.",
+    "habitat": "Im Loch Ness, einem tiefen See in Schottland.",
+    "food": "In unserer Geschichte Wasserpflanzen und Fische.",
+    "special": "Mit ihrem langen Hals kann sie aus dem Wasser gucken, ohne ganz aufzutauchen.",
+    "origin": "Die Geschichten um das Loch-Ness-Wesen sind eine moderne schottische Legende. Seine Existenz ist nicht belegt. Eine moderne Legende; sie ist nicht wissenschaftlich belegt. Nahuelito ist ein eigener moderner Seemythos aus Argentinien.",
+    "wonder": "Welche Wellen macht sie beim Schwimmen?",
+    "motion": "swim",
+    "color": "35-color.jpg",
+    "line": "35-line.png",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Schottland, Loch Ness",
+    "aliases": "Nessie;Loch-Ness-Monster;Loch Ness"
+  },
+  {
+    "name": "Kraken",
+    "group": 3,
+    "danger": 3,
+    "size": "In Sagen so groß wie ein Schiff.",
+    "habitat": "Im tiefen, weiten Meer.",
+    "food": "In unserer Welt Fische, Muscheln und Zauberalgen.",
+    "special": "Acht kräftige Arme helfen ihm, Dinge zu greifen. Man lässt ihm im Meer genügend Platz.",
+    "origin": "Der Kraken ist ein riesiges Meereswesen aus nordischen Seefahrergeschichten. Der Kraken stammt vor allem aus nordischen Seefahrergeschichten. Moderne Internetberichte verbinden ihn teilweise mit der Antarktis, ohne einen Nachweis.",
+    "wonder": "Kannst du alle acht Arme zählen?",
+    "motion": "swim",
+    "color": "36-color.jpg",
+    "line": "36-line.png",
+    "regions": [
+      "Europa",
+      "Antarktis"
+    ],
+    "culture": "Nordische Seefahrersagen; moderne antarktische Erzählungen",
+    "aliases": "Krake;Kraken"
+  },
+  {
+    "name": "Vogel Roch",
+    "group": 3,
+    "danger": 2,
+    "size": "Ein Vogel mit Flügeln so breit wie ein Haus.",
+    "habitat": "Auf hohen, abgelegenen Inselbergen.",
+    "food": "In unserer Welt große Früchte und Fische.",
+    "special": "Seine Flügel sind so mächtig, dass ein Flügelschlag die Blätter rascheln lässt.",
+    "origin": "Der riesige Vogel Roch oder Ruch kommt in Erzählungen des Nahen Ostens vor, etwa in Sindbads Reisen. Der riesige Vogel stammt aus Geschichten des Nahen Ostens und ist etwa durch Sindbads Reisen bekannt.",
+    "wonder": "Wie groß wäre ein Ei eines solchen Vogels?",
+    "motion": "fly",
+    "color": "37-color.jpg",
+    "line": "37-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Arabische und persische Erzählwelten",
+    "aliases": "Roc;Ruch;Rukh;Roch"
+  },
+  {
+    "name": "Leviathan",
+    "group": 3,
+    "danger": 3,
+    "size": "Ein gewaltiges, schlangenartiges Meereswesen.",
+    "habitat": "In den tiefsten Bereichen der Fantasiemeere.",
+    "food": "In unserem Buch große Schwärme von Zauberfischen und Meeresalgen.",
+    "special": "Sein riesiger Körper zieht Wellen hinter sich her. Von weit weg sieht er wunderschön aus.",
+    "origin": "Der Leviathan ist ein mächtiges Meereswesen aus alten biblischen Überlieferungen. Die biblische Meeresgestalt hat religiöse Bedeutung. Unser blaues Meereswesen ist ein freundlicher, frei erfundener Entwurf.",
+    "wonder": "Wie viele Farben hätte sein schimmerndes Schuppenkleid?",
+    "motion": "swim",
+    "color": "38-color.jpg",
+    "line": "38-line.png",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Biblische Überlieferungen, Westasien",
+    "aliases": "Leviatan;Leviathan"
+  },
+  {
+    "name": "Brownie",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Schottland und Nordengland",
+    "aliases": "",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "Klein wie ein Kinderspielzeug.",
+    "habitat": "In alten Häusern, Scheunen und Höfen.",
+    "food": "Brot, Milch und Haferbrei.",
+    "special": "Er hilft heimlich beim Aufräumen, wenn alle schlafen.",
+    "origin": "In schottischen Geschichten ist der Brownie ein Hausgeist, der Hilfe statt Lohn mag.",
+    "wonder": "Was könnte er nachts bei dir aufräumen?",
+    "color": "039-color.jpg",
+    "line": "039-line.png"
+  },
+  {
+    "name": "Domowoi",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Slawische Überlieferungen",
+    "aliases": "Domovoi;Domovoy;Domowoj",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "Handgroß bis katzengroß.",
+    "habitat": "An warmen Herdstellen und unter Dielen.",
+    "food": "Ein Schälchen Brei und Brot.",
+    "special": "Er passt auf das Zuhause, seine Menschen und Haustiere auf.",
+    "origin": "In slawischen Sagen heißt der Hausgeist auch Domovoi.",
+    "wonder": "Wo würdest du ihm ein gemütliches Plätzchen bauen?",
+    "color": "040-color.jpg",
+    "line": "040-line.png"
+  },
+  {
+    "name": "Heinzelmännchen",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Köln, Deutschland",
+    "aliases": "",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "So klein wie ein Spielzeugmännchen.",
+    "habitat": "In Werkstätten und unter Dachböden.",
+    "food": "Kleine Brötchen und Apfelstücke.",
+    "special": "Sie verrichten in Kölner Geschichten nachts die Arbeit.",
+    "origin": "Die berühmte Kölner Sage erzählt von heimlichen kleinen Helfern.",
+    "wonder": "Welche Arbeit soll dein Heinzelmännchen erledigen?",
+    "color": "041-color.jpg",
+    "line": "041-line.png"
+  },
+  {
+    "name": "Nisse",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Skandinavien",
+    "aliases": "Tomte",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "Etwa so groß wie ein kleiner Wichtel.",
+    "habitat": "Auf Höfen und in Scheunen.",
+    "food": "Warmer Reisbrei, manchmal mit Butter.",
+    "special": "Er achtet auf den Bauernhof und die Tiere.",
+    "origin": "In Dänemark und Norwegen heißt er Nisse, in Schweden auch Tomte.",
+    "wonder": "Welchem Tier würde er heute helfen?",
+    "color": "042-color.jpg",
+    "line": "042-line.png"
+  },
+  {
+    "name": "Gargoyle",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Mittelalterliches Europa",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "land",
+    "size": "Katzengroß bis sehr groß.",
+    "habitat": "Auf Dächern und an alten Gebäuden.",
+    "food": "Regenwasser und magische Kiesel.",
+    "special": "Er sitzt ganz still wie aus Stein. Nachts kann er in unseren Geschichten fliegen.",
+    "origin": "Echte Gargoyles sind verzierte Wasserspeier; in Fantasysagen werden sie zu Wächtern.",
+    "wonder": "Wie sieht dein steinerner Wächter aus?",
+    "color": "043-color.jpg",
+    "line": "043-line.png"
+  },
+  {
+    "name": "Hydra",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "",
+    "group": 3,
+    "danger": 3,
+    "motion": "swim",
+    "size": "So groß wie ein Haus.",
+    "habitat": "An Sümpfen, Seen und Quellen.",
+    "food": "Wasserpflanzen und Fische.",
+    "special": "Sie hat mehrere Köpfe, die alle unterschiedliche Vorlieben haben.",
+    "origin": "In der griechischen Sage begegnet Herakles einer mächtigen mehrköpfigen Hydra.",
+    "wonder": "Wie viele Köpfe würdest du einer Hydra malen?",
+    "color": "044-color.jpg",
+    "line": "044-line.png"
+  },
+  {
+    "name": "Chimäre",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Etwa so groß wie ein Löwe.",
+    "habitat": "Auf sonnigen, felsigen Bergen.",
+    "food": "Beeren, Früchte und magischer Mais.",
+    "special": "Sie vereint Merkmale von Löwe, Ziege und Schlange.",
+    "origin": "Die Chimäre kommt in griechischen Heldensagen vor; sie gilt dort als mächtig.",
+    "wonder": "Welcher Teil gefällt dir am besten?",
+    "color": "045-color.jpg",
+    "line": "045-line.png"
+  },
+  {
+    "name": "Medusa",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Griechische Mythologie",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "So groß wie ein Mensch.",
+    "habitat": "In einem geheimen Garten zwischen Felsen.",
+    "food": "Obst und Nüsse.",
+    "special": "Ihre kleinen Haarschlangen sind in unserer Welt ganz freundlich. Ein Zauberblick gehört zur Sage.",
+    "origin": "Medusa ist eine der Gorgonen in griechischen Erzählungen.",
+    "wonder": "Welche Namen würdest du den Haarschlangen geben?",
+    "color": "046-color.jpg",
+    "line": "046-line.png"
+  },
+  {
+    "name": "Fenrir",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nordische Mythologie",
+    "aliases": "",
+    "group": 3,
+    "danger": 3,
+    "motion": "land",
+    "size": "Ein riesiger Wolf.",
+    "habitat": "In den weiten Wäldern nordischer Geschichten.",
+    "food": "Herzhafte Pilze und magische Leckerbissen.",
+    "special": "Er hat gewaltige Kraft und wächst in den Sagen sehr groß.",
+    "origin": "Fenrir ist ein berühmter mythischer Wolf der nordischen Überlieferung.",
+    "wonder": "Wie klingt das Heulen eines Riesenwolfes?",
+    "color": "047-color.jpg",
+    "line": "047-line.png"
+  },
+  {
+    "name": "Jörmungandr",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nordische Mythologie",
+    "aliases": "Jormungandr;Midgardschlange",
+    "group": 3,
+    "danger": 3,
+    "motion": "swim",
+    "size": "So lang, dass er die Welt umschlingen soll.",
+    "habitat": "Im weiten Meer.",
+    "food": "Fische und leuchtender Zauberseetang.",
+    "special": "Man erzählt, sein Körper reiche um die ganze Welt.",
+    "origin": "Die Midgardschlange ist eine Gestalt der nordischen Mythologie.",
+    "wonder": "Kannst du mit deinen Armen einen großen Kreis formen?",
+    "color": "048-color.jpg",
+    "line": "048-line.png"
+  },
+  {
+    "name": "Draugr",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Nordische Sagen",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Menschengroß.",
+    "habitat": "In alten Hügeln und einsamen Hallen der Sagen.",
+    "food": "In unserer Fantasiewelt nur Mondschein.",
+    "special": "Er kann in Geschichten über alte Orte wachen.",
+    "origin": "Draugar sind unheimliche Gestalten nordischer Sagas; unsere Figur ist ein sanfter Hügelgeist.",
+    "wonder": "Was würdest du in einer alten Schatztruhe finden?",
+    "color": "049-color.jpg",
+    "line": "049-line.png"
+  },
+  {
+    "name": "Banshee",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Irland",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Menschengroß.",
+    "habitat": "In Nebelwäldern und alten Landschaften.",
+    "food": "Mondtau und Zauberbeeren.",
+    "special": "Ihre Stimme kündigt in irischen Sagen wichtige traurige Ereignisse an.",
+    "origin": "Die Banshee ist eine irische Sagenfrau, keine böse Fee. Wir zeigen sie sanft und friedlich.",
+    "wonder": "Welche Melodie könnte sie summen?",
+    "color": "050-color.jpg",
+    "line": "050-line.png"
+  },
+  {
+    "name": "Kelpie",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Schottland",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "swim",
+    "size": "So groß wie ein Pferd.",
+    "habitat": "In stillen Seen und Flüssen.",
+    "food": "Wasserpflanzen und magische Äpfel.",
+    "special": "Sein Fell schimmert nass, und es kann seine Gestalt wechseln.",
+    "origin": "Kelpies sind schottische Wasserpferde; Geschichten warnen vor ungewohntem Wasser.",
+    "wonder": "Welche Farbe hätte seine Wassermähne?",
+    "color": "051-color.jpg",
+    "line": "051-line.png"
+  },
+  {
+    "name": "Dullahan",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Irland",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "hop",
+    "size": "Ein Reiter auf einem Pferd.",
+    "habitat": "Auf alten Wegen in der Nacht.",
+    "food": "Mondlicht für ihn und Zauberheu für das Pferd.",
+    "special": "In unserer Fabelwelt trägt er einen runden Helm und reitet leise im Mondlicht.",
+    "origin": "In irischen Geschichten ist er ein geheimnisvoller Warnreiter. Wir zeigen bewusst eine harmlose Fantasiefigur.",
+    "wonder": "Wie würdest du das Pferd nennen?",
+    "color": "052-color.jpg",
+    "line": "052-line.png"
+  },
+  {
+    "name": "Baba Jaga",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Slawische Märchen",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "land",
+    "size": "Menschengroß.",
+    "habitat": "In einer kleinen Hütte tief im Wald.",
+    "food": "Pilzsuppe, Beeren und Kräutertee.",
+    "special": "Ihre berühmte Hütte steht in vielen Märchen auf Hühnerbeinen.",
+    "origin": "Baba Jaga kann in slawischen Märchen helfen oder schwierige Aufgaben stellen.",
+    "wonder": "Wohin könnte ihre Hütte spazieren?",
+    "color": "053-color.jpg",
+    "line": "053-line.png"
+  },
+  {
+    "name": "Wassermann",
+    "regions": [
+      "Europa"
+    ],
+    "culture": "Mitteleuropa und slawische Sagen",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Menschengroß.",
+    "habitat": "An Teichen, Flüssen und Mühlbächen.",
+    "food": "Wasserpflanzen und magische Muscheln.",
+    "special": "Er kennt jedes Versteck unter Wasser.",
+    "origin": "Wassergeister kommen in vielen europäischen Erzählungen vor, etwa Nix oder Vodník.",
+    "wonder": "Welche Dinge würdest du nicht ins Wasser werfen?",
+    "color": "054-color.jpg",
+    "line": "054-line.png"
+  },
+  {
+    "name": "Fenghuang",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "China",
+    "aliases": "Feng Huang;chinesischer Phönix",
+    "group": 2,
+    "danger": 0,
+    "motion": "fly",
+    "size": "So groß wie ein großer Pfau.",
+    "habitat": "In prächtigen Wäldern und Gärten der Sagen.",
+    "food": "Früchte und duftende Blüten.",
+    "special": "Seine bunten Federn stehen für Glück, Harmonie und Tugend.",
+    "origin": "Der Fenghuang ist ein eigener chinesischer Sagenvogel, nicht einfach der europäische Phönix.",
+    "wonder": "Welche Farbe wäre deine schönste Feder?",
+    "color": "055-color.jpg",
+    "line": "055-line.png"
+  },
+  {
+    "name": "Bai Ze",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "China",
+    "aliases": "",
+    "group": 2,
+    "danger": 0,
+    "motion": "land",
+    "size": "Etwa so groß wie ein Pony.",
+    "habitat": "In stillen Bergen und magischen Bibliotheken.",
+    "food": "Blätter, Beeren und Zauberfrüchte.",
+    "special": "Er kennt Geschichten über viele andere Wesen.",
+    "origin": "Bai Ze ist ein weises chinesisches Sagenwesen, das Wissen über Geister besitzt.",
+    "wonder": "Welche Frage würdest du Bai Ze stellen?",
+    "color": "056-color.jpg",
+    "line": "056-line.png"
+  },
+  {
+    "name": "Baku",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan und China",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein kleiner Hund.",
+    "habitat": "In der Nähe friedlicher Traumwelten.",
+    "food": "Schlechte Träume und süße Traumbeeren.",
+    "special": "Er soll Albträume verschlingen und gute Träume zurücklassen.",
+    "origin": "Die Figur des Baku kommt in ostasiatischen Geschichten vor und ist besonders in Japan als Traumfresser bekannt.",
+    "wonder": "Welchen schönen Traum würdest du ihm schenken?",
+    "color": "057-color.jpg",
+    "line": "057-line.png"
+  },
+  {
+    "name": "Tengu",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Etwa so groß wie ein Mensch.",
+    "habitat": "In hohen Bergen und Wäldern.",
+    "food": "Nüsse, Früchte und Reis.",
+    "special": "In manchen Geschichten haben Tengu Flügel, in anderen eine lange Nase.",
+    "origin": "Tengu sind japanische Vogelmenschen oder Berggeister, oft stolz und zauberkundig.",
+    "wonder": "Wohin würdest du mit ihm fliegen?",
+    "color": "058-color.jpg",
+    "line": "058-line.png"
+  },
+  {
+    "name": "Oni",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Ein sehr kräftiger Riese oder großer Kobold.",
+    "habitat": "In Bergen und alten Geschichten.",
+    "food": "Reiskuchen und magische Bohnen.",
+    "special": "Seine kleinen Hörner und seine große Kraft fallen sofort auf.",
+    "origin": "Oni sind japanische mächtige Geistergestalten; in Jannes Welt ist er ein freundlicher, vorsichtiger Riese.",
+    "wonder": "Wie viele Bohnen passen in seine große Schale?",
+    "color": "059-color.jpg",
+    "line": "059-line.png"
+  },
+  {
+    "name": "Yuki-onna",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Japan",
+    "aliases": "Yuki Onna;Schneefrau",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Menschengroß.",
+    "habitat": "In winterlichen Wäldern und Schneelandschaften.",
+    "food": "Schneesterne und Eisblüten.",
+    "special": "Sie erscheint in Schneegeschichten und kann wie ein Schneewirbel verschwinden.",
+    "origin": "Yuki-onna bedeutet Schneefrau. Wir erzählen die schöne, sanfte Winterseite der Sage.",
+    "wonder": "Was ist dein Lieblingsschneespiel?",
+    "color": "060-color.jpg",
+    "line": "060-line.png"
+  },
+  {
+    "name": "Garuda",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Südasien und Südostasien",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "fly",
+    "size": "Ein gewaltiger Vogel.",
+    "habitat": "Im Himmel über Bergen und Wolken.",
+    "food": "Himmelsfrüchte in unserer Fantasie.",
+    "special": "Garuda ist ein kraftvoller mythischer Vogel.",
+    "origin": "Er hat eine besondere religiöse Bedeutung, insbesondere als Reittier Vishnus in hinduistischen Überlieferungen; wir behandeln sie respektvoll.",
+    "wonder": "Welche Wolkenform würdest du ihm zeigen?",
+    "color": "061-color.jpg",
+    "line": "061-line.png"
+  },
+  {
+    "name": "Naga",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Süd- und Südostasien",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Von schlangengroß bis riesig.",
+    "habitat": "An Flüssen, Seen und unterirdischen Wasserwelten.",
+    "food": "Wasserfrüchte und magische Blüten.",
+    "special": "Manche Geschichten zeigen Naga mit mehreren Schlangenköpfen.",
+    "origin": "Naga sind besondere Schlangenwesen in hinduistischen, buddhistischen und weiteren regionalen Traditionen.",
+    "wonder": "Was könnte eine Naga im Wasser entdecken?",
+    "color": "062-color.jpg",
+    "line": "062-line.png"
+  },
+  {
+    "name": "Rakshasa",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Indien und Südasien",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Menschen- bis riesengroß.",
+    "habitat": "In magischen Wäldern und alten Geschichten.",
+    "food": "Kokosnüsse und Zaubergemüse.",
+    "special": "In manchen Geschichten können sie sehr stark werden oder ihre Gestalt verändern.",
+    "origin": "Rakshasas gehören zu vielen südasiatischen Erzählungen; sie sind nicht alle gleich. Unsere Figur ist eine freundliche Neuinterpretation.",
+    "wonder": "In welches Tier könnte sie sich verwandeln?",
+    "color": "063-color.jpg",
+    "line": "063-line.png"
+  },
+  {
+    "name": "Makara",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Indien und Südostasien",
+    "aliases": "",
+    "group": 3,
+    "danger": 1,
+    "motion": "swim",
+    "size": "So groß wie ein Krokodil.",
+    "habitat": "In Flüssen und Meeren.",
+    "food": "Wasserfrüchte und Pflanzen.",
+    "special": "Es vereint Eigenschaften verschiedener Wassertiere, oft Krokodil, Fisch und Elefant.",
+    "origin": "Makara ist ein traditionelles Wassermischwesen, auch in religiöser Kunst und Architektur.",
+    "wonder": "Welche Tiermerkmale entdeckst du?",
+    "color": "064-color.jpg",
+    "line": "064-line.png"
+  },
+  {
+    "name": "Gumiho",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Korea",
+    "aliases": "",
+    "group": 1,
+    "danger": 2,
+    "motion": "hop",
+    "size": "So groß wie ein Fuchs.",
+    "habitat": "In Wäldern und bei alten Dörfern.",
+    "food": "Zaubertrauben und Beeren.",
+    "special": "Seine neun Schwänze verraten seine magischen Kräfte.",
+    "origin": "Der neunschwänzige Fuchs gehört zur koreanischen Folklore und hat andere Geschichten als der japanische Kitsune.",
+    "wonder": "Wie würdest du seine neun Schwänze zählen?",
+    "color": "065-color.jpg",
+    "line": "065-line.png"
+  },
+  {
+    "name": "Dokkaebi",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Korea",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "land",
+    "size": "So groß wie ein kleiner Kobold.",
+    "habitat": "In Bergen, Wäldern und einsamen Häusern.",
+    "food": "Reiskuchen und Nüsse.",
+    "special": "Er liebt knifflige Streiche und Überraschungen.",
+    "origin": "Dokkaebi sind besondere koreanische Geister, die Menschen oft auf die Probe stellen.",
+    "wonder": "Welchen harmlosen Streich könnte er spielen?",
+    "color": "066-color.jpg",
+    "line": "066-line.png"
+  },
+  {
+    "name": "Haetae",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Korea",
+    "aliases": "Haechi",
+    "group": 2,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein großer Löwe.",
+    "habitat": "Vor Toren, Palästen und Häusern.",
+    "food": "Steinbeeren und magische Früchte.",
+    "special": "Es gilt als Wächter gegen Feuer und Ungerechtigkeit.",
+    "origin": "Haetae oder Haechi ist ein koreanisches Schutzwesen; verwandt mit dem chinesischen Xiezhi.",
+    "wonder": "Wie könntest du anderen gerecht helfen?",
+    "color": "067-color.jpg",
+    "line": "067-line.png"
+  },
+  {
+    "name": "Imugi",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Korea",
+    "aliases": "",
+    "group": 3,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Eine lange Riesenschlange.",
+    "habitat": "In Flüssen, Seen und Bergen.",
+    "food": "Wasserpflanzen und Zauberfische.",
+    "special": "Es träumt davon, nach langer Zeit ein Drache zu werden.",
+    "origin": "Imugi kommen in koreanischen Drachengeschichten vor.",
+    "wonder": "Welche Flügel würdest du ihm wünschen?",
+    "color": "068-color.jpg",
+    "line": "068-line.png"
+  },
+  {
+    "name": "Aswang",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Philippinen",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Seine Größe kann sich verändern.",
+    "habitat": "In den Nachtgeschichten vieler Inseln.",
+    "food": "In unserer Geschichte Nachtfrüchte.",
+    "special": "Es ist ein Gestaltwandler; bei uns verwandelt es sich in eine freundliche Fledermauskatze.",
+    "origin": "Aswang ist ein Sammelbegriff für unterschiedliche Figuren der philippinischen Folklore; die alten Geschichten können unheimlich sein.",
+    "wonder": "Welche niedliche Gestalt würdest du erfinden?",
+    "color": "069-color.jpg",
+    "line": "069-line.png"
+  },
+  {
+    "name": "Diwata",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Philippinen",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "fly",
+    "size": "Von feenklein bis menschengroß.",
+    "habitat": "In Wäldern, an Bergen und Gewässern.",
+    "food": "Nektar und Früchte.",
+    "special": "Diwata schützen in manchen Geschichten die Natur.",
+    "origin": "Der Begriff hat auf den Philippinen je nach Region verschiedene spirituelle Bedeutungen.",
+    "wonder": "Welche Pflanze möchtest du gemeinsam schützen?",
+    "color": "070-color.jpg",
+    "line": "070-line.png"
+  },
+  {
+    "name": "Bakunawa",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Philippinen",
+    "aliases": "",
+    "group": 3,
+    "danger": 3,
+    "motion": "swim",
+    "size": "Ein riesiger Meeresdrache.",
+    "habitat": "In den Tiefen des Meeres.",
+    "food": "Mondlicht und Zauberfische.",
+    "special": "In alten Geschichten wird eine Mondfinsternis mit diesem Drachen erklärt.",
+    "origin": "Bakunawa gehört zu philippinischen, insbesondere visayanischen, Erzählungen über den Mond.",
+    "wonder": "Wie viele Monde würdest du am Himmel malen?",
+    "color": "071-color.jpg",
+    "line": "071-line.png"
+  },
+  {
+    "name": "Sarimanok",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Philippinen, Maranao",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "fly",
+    "size": "So groß wie ein bunter Hahn.",
+    "habitat": "In wunderbaren Wäldern und königlichen Geschichten.",
+    "food": "Kleine Fische und Früchte.",
+    "special": "Er hat prächtige bunte Federn und trägt in Darstellungen oft einen Fisch.",
+    "origin": "Der Sarimanok ist ein wichtiges Symbol der Kunst der Maranao auf Mindanao.",
+    "wonder": "Welche bunten Muster gefallen dir?",
+    "color": "072-color.jpg",
+    "line": "072-line.png"
+  },
+  {
+    "name": "Tikbalang",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Philippinen",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "hop",
+    "size": "Etwa menschengroß oder größer.",
+    "habitat": "In Regenwäldern und auf einsamen Pfaden.",
+    "food": "Obst und frische Blätter.",
+    "special": "Seine Gestalt erinnert an einen Menschen mit Pferdekopf.",
+    "origin": "Tikbalang sind Waldgestalten in philippinischen Geschichten, die Reisende verwirren können.",
+    "wonder": "Welche Wegmarkierung würdest du ihm schenken?",
+    "color": "073-color.jpg",
+    "line": "073-line.png"
+  },
+  {
+    "name": "Simurgh",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Persien, Iran",
+    "aliases": "",
+    "group": 3,
+    "danger": 0,
+    "motion": "fly",
+    "size": "Ein gewaltiger, prächtiger Vogel.",
+    "habitat": "Auf hohen Bergen und in Himmelsgärten.",
+    "food": "Zauberfrüchte und goldene Körner.",
+    "special": "Er steht in Geschichten für Weisheit und Hilfe.",
+    "origin": "Der Simurgh ist unter anderem im persischen Königsbuch Schāhnāme bekannt.",
+    "wonder": "Welche gute Tat könnte er heute vollbringen?",
+    "color": "074-color.jpg",
+    "line": "074-line.png"
+  },
+  {
+    "name": "Dschinn",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Arabische und islamische Überlieferung",
+    "aliases": "Djinn;Jinn;Genie",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Kann in Geschichten verschiedene Größen annehmen.",
+    "habitat": "In Wüsten, Bergen und verborgenen Orten der Erzählungen.",
+    "food": "Wir erfinden Sternenstaub und Licht.",
+    "special": "In Geschichten können Dschinn selbst entscheiden, ob sie helfen oder Streiche spielen.",
+    "origin": "Dschinn haben auch eine Bedeutung im islamischen Glauben. Unsere Lampenfigur ist nur eine Märcheninterpretation.",
+    "wonder": "Welchen freundlichen Wunsch hättest du?",
+    "color": "075-color.jpg",
+    "line": "075-line.png"
+  },
+  {
+    "name": "Lamassu",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Mesopotamien",
+    "aliases": "",
+    "group": 3,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein Tor.",
+    "habitat": "An Palästen und uralten Stadttoren.",
+    "food": "Magische Datteln und Getreide.",
+    "special": "Ein geflügelter Wächter mit Tierkörper und Menschenkopf.",
+    "origin": "Lamassu sind Schutzwesen, deren monumentale Figuren assyrische Eingänge bewachten.",
+    "wonder": "Was sollte dein eigener Wächter behüten?",
+    "color": "076-color.jpg",
+    "line": "076-line.png"
+  },
+  {
+    "name": "Div",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Persische Sagen",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "land",
+    "size": "Wie ein Riese.",
+    "habitat": "In Bergen und versteckten Höhlen.",
+    "food": "Zaubermelonen und Bergfrüchte.",
+    "special": "Er ist stark und kann in manchen Geschichten zaubern.",
+    "origin": "Div-Gestalten begegnen uns in persischer Literatur und Mythologie; unsere Version ist ein friedlicher Riese.",
+    "wonder": "Welches große Ding könnte er tragen?",
+    "color": "077-color.jpg",
+    "line": "077-line.png"
+  },
+  {
+    "name": "Mantikor",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Persische und später europäische Sagen",
+    "aliases": "Manticore",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "Löwengroß.",
+    "habitat": "In trockenen Wäldern und Felsregionen.",
+    "food": "In unserer Welt saftige Zauberfrüchte.",
+    "special": "Er hat einen Löwenkörper, ein menschenähnliches Gesicht und einen besonderen Schwanz.",
+    "origin": "Der Mantikor wurde in antiken Berichten über Persien und Indien beschrieben und später in europäischen Bestiarien.",
+    "wonder": "Wie würdest du seinen Schwanz verzieren?",
+    "color": "078-color.jpg",
+    "line": "078-line.png"
+  },
+  {
+    "name": "Anzu",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Mesopotamien",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "fly",
+    "size": "So groß wie ein kleiner Berg.",
+    "habitat": "Hoch über felsigen Landschaften.",
+    "food": "Magische Körner und Früchte.",
+    "special": "Sein kräftiger Adlerkörper trägt einen löwenartigen Kopf.",
+    "origin": "Anzu ist ein mächtiger Sagenvogel in mesopotamischen Überlieferungen.",
+    "wonder": "Welche Geräusche machen seine großen Flügel?",
+    "color": "079-color.jpg",
+    "line": "079-line.png"
+  },
+  {
+    "name": "Druk",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Bhutan und Tibet",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "fly",
+    "size": "So groß wie ein Wolkendrache.",
+    "habitat": "Über Bergen zwischen Gewitterwolken.",
+    "food": "Zauberwolken und Sternenfrüchte.",
+    "special": "Sein Name verbindet ihn mit Donner und Drachen.",
+    "origin": "Druk ist der Donnerdrache, ein bedeutendes Symbol Bhutans.",
+    "wonder": "Wie klingt ein Donner in deiner Fantasie?",
+    "color": "080-color.jpg",
+    "line": "080-line.png"
+  },
+  {
+    "name": "Schneelöwe",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Tibet und Himalaya",
+    "aliases": "Schneeloewe;Snow Lion",
+    "group": 2,
+    "danger": 0,
+    "motion": "hop",
+    "size": "So groß wie ein Löwe.",
+    "habitat": "In schneebedeckten Bergen.",
+    "food": "Eisblüten und magische Beeren.",
+    "special": "Seine leuchtende Mähne erinnert an hohe Berggipfel.",
+    "origin": "Der Schneelöwe ist ein wichtiges Symbol in tibetischen Traditionen, auch für Mut und Stärke.",
+    "wonder": "Welche Farbe hätte deine Löwenmähne?",
+    "color": "081-color.jpg",
+    "line": "081-line.png"
+  },
+  {
+    "name": "Aziza",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Benin und Westafrika",
+    "aliases": "",
+    "group": 0,
+    "danger": 0,
+    "motion": "fly",
+    "size": "Klein wie eine Waldfee.",
+    "habitat": "In schattigen Wäldern und zwischen Wurzeln.",
+    "food": "Beeren, Nüsse und Blüten.",
+    "special": "In Geschichten teilen die kleinen Waldwesen hilfreiches Wissen.",
+    "origin": "Aziza werden besonders in westafrikanischen Überlieferungen aus dem Umfeld der Fon genannt.",
+    "wonder": "Welches Wissen über den Wald würdest du teilen?",
+    "color": "082-color.jpg",
+    "line": "082-line.png"
+  },
+  {
+    "name": "Yumboe",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Senegal, Wolof-Überlieferungen",
+    "aliases": "",
+    "group": 0,
+    "danger": 0,
+    "motion": "fly",
+    "size": "So klein wie ein Wichtel.",
+    "habitat": "An Hügeln, in der Nähe von Dörfern und im Mondlicht.",
+    "food": "Zauberbrot und süße Früchte.",
+    "special": "In Erzählungen gehören sie zu den freundlichen kleinen Wesen.",
+    "origin": "Yumboes werden mit senegalesischen Volkserzählungen verbunden. Die Geschichten unterscheiden sich je nach Quelle.",
+    "wonder": "Wie würde ein Mondlichtfest aussehen?",
+    "color": "083-color.jpg",
+    "line": "083-line.png"
+  },
+  {
+    "name": "Mmoatia",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Ghana, Akan und Asante",
+    "aliases": "Mmoatia;Mmoatia-Geist",
+    "group": 0,
+    "danger": 1,
+    "motion": "land",
+    "size": "Klein wie ein Kobold.",
+    "habitat": "Tief in Wäldern und zwischen Bäumen.",
+    "food": "Beeren, Samen und Blätter.",
+    "special": "Sie kennen die Wildnis sehr gut und können Menschen überraschen.",
+    "origin": "Mmoatia sind kleine Waldwesen in Akan-Erzähltraditionen; es gibt verschiedene Vorstellungen.",
+    "wonder": "Welches Tier würdest du im Wald schützen?",
+    "color": "084-color.jpg",
+    "line": "084-line.png"
+  },
+  {
+    "name": "Nommo",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Mali, Dogon",
+    "aliases": "",
+    "group": 2,
+    "danger": 0,
+    "motion": "swim",
+    "size": "In unseren Bildern etwa menschengroß.",
+    "habitat": "Mit Wasser und Ursprungsgeschichten verbunden.",
+    "food": "Zauberwasser und leuchtende Wasserpflanzen.",
+    "special": "In Überlieferungen werden Nommo mit Wasser und Wissen verbunden.",
+    "origin": "Nommo sind bedeutsame Wesen religiöser Überlieferungen der Dogon. Unsere Darstellung ist bewusst eine freie Fantasieinterpretation, keine religiöse Abbildung.",
+    "wonder": "Was könnte man über Wasser lernen?",
+    "color": "085-color.jpg",
+    "line": "085-line.png"
+  },
+  {
+    "name": "Anansi",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Westafrika, Akan; auch Karibik",
+    "aliases": "",
+    "group": 0,
+    "danger": 1,
+    "motion": "land",
+    "size": "So klein wie eine Spinne.",
+    "habitat": "Zwischen Bäumen und in Geschichten.",
+    "food": "Früchte und magische Tautropfen.",
+    "special": "Anansi löst Probleme oft mit schlauen Ideen und liebt Geschichten.",
+    "origin": "Anansi ist eine berühmte Tricksterfigur, deren Geschichten auch in die Karibik gelangten.",
+    "wonder": "Welche Geschichte könnte er heute erzählen?",
+    "color": "086-color.jpg",
+    "line": "086-line.png"
+  },
+  {
+    "name": "Ammit",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Altes Ägypten",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "So groß wie ein Nilpferd.",
+    "habitat": "In alten ägyptischen Jenseitsgeschichten.",
+    "food": "In unserer Fabelwelt Krokodilfrüchte.",
+    "special": "Ammit verbindet Krokodil, Löwe und Nilpferd.",
+    "origin": "Die Figur gehört zur altägyptischen Vorstellung vom Totengericht. Wir zeigen nur das freundliche Mischwesen.",
+    "wonder": "Welche drei Tiere erkennst du?",
+    "color": "087-color.jpg",
+    "line": "087-line.png"
+  },
+  {
+    "name": "Tokoloshe",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Südliches Afrika",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "land",
+    "size": "Ein kleines, verborgenes Wesen.",
+    "habitat": "In Geschichten über Wasser und verborgene Orte.",
+    "food": "Waldfrüchte in unserer Welt.",
+    "special": "Es kann unscheinbar bleiben und sich verstecken.",
+    "origin": "Tokoloshe kommen in verschiedenen südafrikanischen Erzählungen und Glaubensvorstellungen vor, oft eher unheimlich. Unsere Figur ist ein freundlicher Wichtel.",
+    "wonder": "Wo könnte ein kleiner Wichtel sich verstecken?",
+    "color": "088-color.jpg",
+    "line": "088-line.png"
+  },
+  {
+    "name": "Impundulu",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "Südliches Afrika",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "fly",
+    "size": "Ein großer Vogel.",
+    "habitat": "Hoch über Landschaften und Gewitterwolken.",
+    "food": "Zauberkörner und Wolkentropfen.",
+    "special": "Er ist in Geschichten eng mit Blitz und Gewitter verbunden.",
+    "origin": "Der Blitzvogel ist unter anderem in Erzählungen der Xhosa und Zulu bekannt.",
+    "wonder": "Welche Farbe hat ein Blitz in deinem Bild?",
+    "color": "089-color.jpg",
+    "line": "089-line.png"
+  },
+  {
+    "name": "Mami Wata",
+    "regions": [
+      "Afrika"
+    ],
+    "culture": "West- und Zentralafrika, Diaspora",
+    "aliases": "Mami-Wata",
+    "group": 2,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Menschengroß oder wandelbar.",
+    "habitat": "An Gewässern und in Geschichten rund ums Meer.",
+    "food": "In unserer Welt Meerfrüchte und Wasserblüten.",
+    "special": "Sie wird mit der Kraft und Schönheit des Wassers verbunden.",
+    "origin": "Mami Wata bezeichnet lebendige spirituelle Traditionen und ist nicht einfach ein Fabeltier. Unsere Illustration ist eine freie, respektvolle Meerjungfrauen-Fantasie.",
+    "wonder": "Was ist besonders schön am Meer?",
+    "color": "090-color.jpg",
+    "line": "090-line.png"
+  },
+  {
+    "name": "Donnervogel",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Verschiedene indigene Traditionen Nordamerikas",
+    "aliases": "Thunderbird;Sturmvogel",
+    "group": 3,
+    "danger": 3,
+    "motion": "fly",
+    "size": "Ein gewaltiger Vogel.",
+    "habitat": "Hoch über Bergen und Wolken.",
+    "food": "In unserer Welt Wolkenfrüchte.",
+    "special": "Donner und Blitze werden in manchen Überlieferungen mit einem mächtigen Vogel verbunden.",
+    "origin": "Thunderbird ist kein einheitlicher Mythos; seine Bedeutung unterscheidet sich zwischen Gemeinschaften. Unser Vogel ist freie Fantasie, keine sakrale Darstellung.",
+    "wonder": "Wie malst du eine Gewitterwolke?",
+    "color": "091-color.jpg",
+    "line": "091-line.png"
+  },
+  {
+    "name": "Mishipeshu",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Anishinaabe, Große Seen",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "So groß wie ein großer Panther.",
+    "habitat": "In tiefen Seen und Wasserwelten.",
+    "food": "Zauberfische und Seepflanzen.",
+    "special": "Es verbindet Katzen- und Wasserwesenmerkmale.",
+    "origin": "Mishipeshu ist eine mächtige Unterwassergestalt in Anishinaabe-Überlieferungen. Unsere Darstellung ist eine freie Fantasie.",
+    "wonder": "Welches Muster könnten seine Schuppen haben?",
+    "color": "092-color.jpg",
+    "line": "092-line.png"
+  },
+  {
+    "name": "Alux",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Maya, Halbinsel Yucatán",
+    "aliases": "Aluxoob;Aluxo’ob",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "So klein wie ein Kinderspielzeug.",
+    "habitat": "Auf Feldern und in Wäldern.",
+    "food": "Mais und Obst.",
+    "special": "In manchen Geschichten passen Aluxo'ob auf Felder und Ernten auf.",
+    "origin": "Alux-Geister kommen in Maya-Überlieferungen vor, die auch heute Bedeutung haben.",
+    "wonder": "Was möchtest du auf einem Feld anbauen?",
+    "color": "093-color.jpg",
+    "line": "093-line.png"
+  },
+  {
+    "name": "Camazotz",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Maya, Kʼicheʼ-Erzählungen",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "fly",
+    "size": "So groß wie eine große Fledermaus.",
+    "habitat": "In Höhlen und dunklen Geschichten.",
+    "food": "Zauberfrüchte und Nektar.",
+    "special": "Seine großen Ohren helfen beim Lauschen.",
+    "origin": "Camazotz erscheint als Fledermausgestalt in Erzählungen des Popol Vuh. Unser Bild zeigt eine ganz harmlose Fledermaus.",
+    "wonder": "Wie schläft eine Fledermaus?",
+    "color": "094-color.jpg",
+    "line": "094-line.png"
+  },
+  {
+    "name": "Cipactli",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Nahua, Zentralmexiko",
+    "aliases": "",
+    "group": 3,
+    "danger": 3,
+    "motion": "swim",
+    "size": "Ein gewaltiges Meereswesen.",
+    "habitat": "In den urzeitlichen Wassern einer Schöpfungsgeschichte.",
+    "food": "In unserer Welt Wasserfrüchte und Zauberfische.",
+    "special": "Es ähnelt einem Krokodil mit ungewöhnlichen Merkmalen.",
+    "origin": "Cipactli gehört zu mexikanischen Schöpfungserzählungen. Unsere Figur ist nur eine freundliche Fantasiegestalt.",
+    "wonder": "Welche Tiere leben schon heute im Wasser?",
+    "color": "095-color.jpg",
+    "line": "095-line.png"
+  },
+  {
+    "name": "Ahuizotl",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Nahua, Zentralmexiko",
+    "aliases": "Ahuitzotl",
+    "group": 1,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Etwa so groß wie ein Hund.",
+    "habitat": "An Flüssen und Seen der Sagen.",
+    "food": "In Jannes Welt Muscheln und Fische.",
+    "special": "Sein Schwanz endet in einer kleinen handähnlichen Form.",
+    "origin": "Ahuizotl ist ein besonderes Wasserwesen aus Erzählungen Zentralmexikos.",
+    "wonder": "Was könnte seine Schwanzhand festhalten?",
+    "color": "096-color.jpg",
+    "line": "096-line.png"
+  },
+  {
+    "name": "Chupacabra",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Puerto Rico und Lateinamerika",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "land",
+    "size": "So groß wie ein Hund.",
+    "habitat": "In modernen Geschichten über Höfe und Landschaften.",
+    "food": "Bei uns nur Obst und Wasser.",
+    "special": "Seine runden Rückenzacken leuchten in der Dämmerung.",
+    "origin": "Chupacabra ist eine moderne Legende, kein nachgewiesenes Tier.",
+    "wonder": "Welche neuen Farben könnte sein Rücken haben?",
+    "color": "097-color.jpg",
+    "line": "097-line.png"
+  },
+  {
+    "name": "La Llorona",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Mexiko und Lateinamerika",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Menschengroß.",
+    "habitat": "An Flussufern in alten Geschichten.",
+    "food": "Mondtau in unserer Fantasie.",
+    "special": "Ihre Geschichten erinnern an Vorsicht am Wasser und an traurige Gefühle.",
+    "origin": "La Llorona ist eine bekannte, oft traurige Warnfigur. Wir erzählen sie ohne erschreckende Szenen.",
+    "wonder": "Wie können wir jemanden trösten?",
+    "color": "098-color.jpg",
+    "line": "098-line.png"
+  },
+  {
+    "name": "Curupira",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien, indigene und Volksüberlieferungen",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein kleines Kind.",
+    "habitat": "Im Wald zwischen hohen Bäumen.",
+    "food": "Obst, Nüsse und Wurzeln.",
+    "special": "Seine Füße zeigen nach hinten; er beschützt in Geschichten die Tiere.",
+    "origin": "Curupira ist ein wichtiger Waldhüter in brasilianischen Erzählungen.",
+    "wonder": "Wie sehen Fußspuren aus, wenn man rückwärts läuft?",
+    "color": "099-color.jpg",
+    "line": "099-line.png"
+  },
+  {
+    "name": "Boitatá",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien",
+    "aliases": "",
+    "group": 3,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Eine lange leuchtende Schlange.",
+    "habitat": "Auf Wiesen, in Wäldern und an Gewässern.",
+    "food": "Zauberlicht und Wasserblüten.",
+    "special": "Es leuchtet wie eine Flamme, ohne dass unsere Bäume brennen.",
+    "origin": "In brasilianischen Erzählungen ist Boitatá eine Feuer- oder Lichtschlange, oft mit Naturschutz verbunden.",
+    "wonder": "Wie kannst du einen Wald beschützen?",
+    "color": "100-color.jpg",
+    "line": "100-line.png"
+  },
+  {
+    "name": "Amaru",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Anden",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "fly",
+    "size": "Eine gewaltige Himmels- oder Wasserschlange.",
+    "habitat": "In Bergen, am Himmel und in Quellen.",
+    "food": "Zauberwasser und Früchte.",
+    "special": "Sie verbindet in manchen Geschichten Himmel, Erde und Wasser.",
+    "origin": "Amaru ist in verschiedenen Andentraditionen eine mächtige Schlangengestalt.",
+    "wonder": "Was passiert, wenn Regen auf die Berge fällt?",
+    "color": "101-color.jpg",
+    "line": "101-line.png"
+  },
+  {
+    "name": "Mapinguari",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Amazonasgebiet",
+    "aliases": "Mapinguary",
+    "group": 3,
+    "danger": 2,
+    "motion": "land",
+    "size": "Ein großer zotteliger Waldkoloss.",
+    "habitat": "Tief im Regenwald.",
+    "food": "Tropische Früchte und Wurzeln.",
+    "special": "Sein dichtes Fell schützt ihn vor dem Regen.",
+    "origin": "Mapinguari ist eine bekannte Waldgestalt in amazonischen Erzählungen. Unser Bild ist eine freundliche Neuinterpretation.",
+    "wonder": "Wie klingt der Regen auf seinem Fell?",
+    "color": "102-color.jpg",
+    "line": "102-line.png"
+  },
+  {
+    "name": "Ciguapa",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Dominikanische Republik",
+    "aliases": "La Ciguapa",
+    "group": 2,
+    "danger": 1,
+    "motion": "land",
+    "size": "Etwa menschengroß.",
+    "habitat": "In bewaldeten Bergen.",
+    "food": "Tropische Früchte und Nüsse.",
+    "special": "Ihre langen Haare und rückwärts gerichteten Füße gehören zur Sage.",
+    "origin": "Ciguapas sind geheimnisvolle Gestalten in dominikanischen Geschichten.",
+    "wonder": "Welche Spuren würdest du auf einem Bergweg entdecken?",
+    "color": "103-color.jpg",
+    "line": "103-line.png"
+  },
+  {
+    "name": "Cadejo",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Zentralamerika",
+    "aliases": "El Cadejo",
+    "group": 2,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein großer Hund.",
+    "habitat": "An Wegen und in nächtlichen Geschichten.",
+    "food": "Obst und magische Hundekekse.",
+    "special": "Manche Cadejo-Geschichten erzählen von einem hellen Hund, der Wandernde begleitet.",
+    "origin": "El Cadejo hat in verschiedenen Ländern schützende und bedrohliche Varianten.",
+    "wonder": "Welchen Namen bekommt dein freundlicher Geisterhund?",
+    "color": "104-color.jpg",
+    "line": "104-line.png"
+  },
+  {
+    "name": "Nahuelito",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Argentinien",
+    "aliases": "",
+    "group": 3,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Ein großes Seewesen.",
+    "habitat": "Im Nahuel-Huapi-See, so erzählt die Legende.",
+    "food": "Zauberfische und Wasserpflanzen.",
+    "special": "Es kann wie ein kleiner Hügel aus dem Wasser schauen.",
+    "origin": "Nahuelito ist ein moderner argentinischer Kryptid, kein bewiesenes Tier.",
+    "wonder": "Wie würdest du es in einem See entdecken?",
+    "color": "105-color.jpg",
+    "line": "105-line.png"
+  },
+  {
+    "name": "Hornschlange",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Verschiedene indigene Traditionen Nordamerikas",
+    "aliases": "Horned Serpent;gehörnte Schlange",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Eine große Schlange.",
+    "habitat": "In Seen, Flüssen oder anderen Wasserwelten.",
+    "food": "Wasserpflanzen und magische Fische.",
+    "special": "Hörner oder andere besondere Merkmale tauchen in unterschiedlichen Geschichten auf.",
+    "origin": "Horned Serpent ist ein englischer Sammelname für verschiedenartige Gestalten, nicht ein einheitlicher Mythos.",
+    "wonder": "Welche Hörner würde deine Fantasieschlange haben?",
+    "color": "106-color.jpg",
+    "line": "106-line.png"
+  },
+  {
+    "name": "Boto",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Amazonasgebiet, Brasilien",
+    "aliases": "Boto cor-de-rosa;Amazonasdelfin",
+    "group": 2,
+    "danger": 1,
+    "motion": "swim",
+    "size": "So groß wie ein Flussdelfin.",
+    "habitat": "Im Amazonas und seinen Nebenflüssen.",
+    "food": "Fische und Zauberfrüchte.",
+    "special": "Geschichten erzählen, dass ein rosa Delfin seine Gestalt ändern kann.",
+    "origin": "Echte Amazonasdelfine gibt es; die Verwandlung gehört zur Legende vom Boto cor-de-rosa.",
+    "wonder": "Welche Geräusche macht ein Delfin?",
+    "color": "107-color.jpg",
+    "line": "107-line.png"
+  },
+  {
+    "name": "Soucouyant",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Karibik",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Klein wie ein Lichtball.",
+    "habitat": "In nächtlichen Inselgeschichten.",
+    "food": "Zauberlicht und Sternenstaub.",
+    "special": "In unserer Version ist es ein kleines leuchtendes Flugwesen.",
+    "origin": "Soucouyant-Geschichten stammen aus der karibischen Folklore. Die Vorlage ist unheimlicher, unser Bild ist bewusst harmlos.",
+    "wonder": "Welche Farbe hätte dein Nachtlicht?",
+    "color": "108-color.jpg",
+    "line": "108-line.png"
+  },
+  {
+    "name": "Saci-Pererê",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien",
+    "aliases": "Saci-Perere;Saci",
+    "group": 1,
+    "danger": 1,
+    "motion": "hop",
+    "size": "So groß wie ein kleines Kind.",
+    "habitat": "In Wäldern und auf Höfen.",
+    "food": "Mais, Obst und Zauberbrot.",
+    "special": "Er trägt in vielen Geschichten eine rote Mütze und wirbelt mit dem Wind.",
+    "origin": "Saci ist eine bekannte brasilianische Tricksterfigur. Ein Bein ist sein besonderes Merkmal.",
+    "wonder": "Welchen lustigen, harmlosen Streich würdest du erfinden?",
+    "color": "109-color.jpg",
+    "line": "109-line.png"
+  },
+  {
+    "name": "Iara",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien",
+    "aliases": "Uiara;Mutter der Wasser",
+    "group": 2,
+    "danger": 1,
+    "motion": "swim",
+    "size": "Menschengroß.",
+    "habitat": "In Flüssen und im Süßwasser.",
+    "food": "Wasserfrüchte und Zauberfische.",
+    "special": "Ihre Stimme ist in vielen Geschichten wunderschön.",
+    "origin": "Iara, auch Uiara genannt, ist eine Wasserfrau brasilianischer Erzählungen; sie ist nicht einfach jede Meerjungfrau.",
+    "wonder": "Was könnte sie für ein Lied singen?",
+    "color": "110-color.jpg",
+    "line": "110-line.png"
+  },
+  {
+    "name": "Cuca",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "land",
+    "size": "Etwa menschengroß.",
+    "habitat": "In versteckten Gärten und Märchenhäusern.",
+    "food": "Kürbissuppe und Früchte.",
+    "special": "In manchen modernen Darstellungen trägt sie eine Krokodilgestalt.",
+    "origin": "Cuca ist eine bekannte brasilianische Märchenfigur, die wir als freundliche Hexenechse zeigen.",
+    "wonder": "Welche Suppe würde sie kochen?",
+    "color": "111-color.jpg",
+    "line": "111-line.png"
+  },
+  {
+    "name": "Caipora",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein kleines Kind.",
+    "habitat": "Im dichten Wald.",
+    "food": "Früchte, Samen und Nüsse.",
+    "special": "Caipora achtet in vielen Geschichten darauf, dass Waldtiere ungestört leben können.",
+    "origin": "Caipora ist ein Waldhüter aus brasilianischen Überlieferungen, ähnlich und doch verschieden vom Curupira.",
+    "wonder": "Welches Waldtier braucht einen sicheren Platz?",
+    "color": "112-color.jpg",
+    "line": "112-line.png"
+  },
+  {
+    "name": "Yacumama",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Amazonasregion",
+    "aliases": "",
+    "group": 3,
+    "danger": 3,
+    "motion": "swim",
+    "size": "Eine sehr große Wasserschlange.",
+    "habitat": "In großen Flüssen und tiefen Gewässern.",
+    "food": "Zauberfische und Wasserpflanzen.",
+    "special": "Ihr Name wird oft als Mutter des Wassers erklärt.",
+    "origin": "Yacumama ist eine mächtige Wassergestalt in amazonischen Geschichten.",
+    "wonder": "Wie weit kann ein großer Fluss fließen?",
+    "color": "113-color.jpg",
+    "line": "113-line.png"
+  },
+  {
+    "name": "Boiúna",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Brasilien, Amazonasgebiet",
+    "aliases": "Boiuna;Cobra Grande",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Eine riesige dunkle Schlange.",
+    "habitat": "In tiefen Flüssen.",
+    "food": "Wasserpflanzen und Zauberfische.",
+    "special": "In Geschichten kann sie sich geheimnisvoll verändern und Wasserwirbel verursachen.",
+    "origin": "Boiúna ist auch als Cobra Grande bekannt; Erzählungen unterscheiden sich regional.",
+    "wonder": "Wie würdest du einen Wasserwirbel malen?",
+    "color": "114-color.jpg",
+    "line": "114-line.png"
+  },
+  {
+    "name": "Muki",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Peru, Anden",
+    "aliases": "Muqui",
+    "group": 0,
+    "danger": 1,
+    "motion": "land",
+    "size": "So klein wie ein Wichtel.",
+    "habitat": "In Bergwerken und unterirdischen Gängen.",
+    "food": "Bergfrüchte und magische Steinbeeren.",
+    "special": "Er kennt glänzende Steine und versteckte Gänge.",
+    "origin": "Muki oder Muqui ist eine Sagengestalt aus Anden-Bergbaugebieten.",
+    "wonder": "Welche funkelnden Steine würdest du sammeln?",
+    "color": "115-color.jpg",
+    "line": "115-line.png"
+  },
+  {
+    "name": "Tunda",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Kolumbien und Ecuador, Pazifikküste",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "land",
+    "size": "Menschengroß.",
+    "habitat": "In Wäldern und Mangroven.",
+    "food": "Früchte und duftende Blüten.",
+    "special": "Eine besondere Fußform verrät die Gestaltwandlerin in manchen Geschichten.",
+    "origin": "La Tunda ist eine Warnfigur afro-pazifischer Erzähltraditionen. Unsere Figur ist sanft dargestellt.",
+    "wonder": "Wie würdest du jemandem zeigen, dass du es wirklich bist?",
+    "color": "116-color.jpg",
+    "line": "116-line.png"
+  },
+  {
+    "name": "Acalica",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Bolivien, Anden",
+    "aliases": "Acalicas",
+    "group": 0,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Klein wie eine Fee.",
+    "habitat": "In Höhlen hoher Berge.",
+    "food": "Wolkentropfen und Schneezauber.",
+    "special": "In Geschichten kann sie mit Wetter und Regen verbunden sein.",
+    "origin": "Acalicas werden in Sammlungen bolivianischer Sagen als Wettergeister beschrieben; die Überlieferung ist regional.",
+    "wonder": "Welches Wetter würdest du für einen Garten wünschen?",
+    "color": "117-color.jpg",
+    "line": "117-line.png"
+  },
+  {
+    "name": "Basilisco Chilote",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Chiloé, Chile",
+    "aliases": "",
+    "group": 1,
+    "danger": 2,
+    "motion": "land",
+    "size": "So groß wie ein Hahn mit Schlangenschwanz.",
+    "habitat": "In Höfen und versteckten Ritzen der Geschichten.",
+    "food": "Körner und Zauberbeeren.",
+    "special": "Er vereint Hahnenmerkmale und Schlangengestalt.",
+    "origin": "Die Insel Chiloé kennt eine eigene Basilisken-Sage, nicht genau dieselbe wie Europa.",
+    "wonder": "Wie sähe sein bunter Kamm aus?",
+    "color": "118-color.jpg",
+    "line": "118-line.png"
+  },
+  {
+    "name": "Alicanto",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Chile",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "fly",
+    "size": "So groß wie ein großer Vogel.",
+    "habitat": "In trockenen Bergen und Wüsten.",
+    "food": "In den Sagen Gold oder Silber.",
+    "special": "Seine Federn können wie Erz im Mondlicht glitzern.",
+    "origin": "Alicanto ist ein chilenischer Sagenvogel aus Bergbaugeschichten.",
+    "wonder": "Welche Feder soll golden und welche silbern sein?",
+    "color": "119-color.jpg",
+    "line": "119-line.png"
+  },
+  {
+    "name": "Bunyip",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Australien, verschiedene Überlieferungen",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Ein großes, unterschiedlich beschriebenes Wasserwesen.",
+    "habitat": "In Sümpfen und Wasserlöchern.",
+    "food": "In unserer Welt Wasserpflanzen und Zauberfische.",
+    "special": "Manche Geschichten beschreiben es als geheimnisvollen Wasserbewohner.",
+    "origin": "Bunyip ist eine Gestalt australischer Überlieferungen, die in vielen Varianten erzählt wird. Unser Bild ist freie Fantasie.",
+    "wonder": "Was könnte am Ufer wachsen?",
+    "color": "120-color.jpg",
+    "line": "120-line.png"
+  },
+  {
+    "name": "Yowie",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Australien",
+    "aliases": "",
+    "group": 3,
+    "danger": 1,
+    "motion": "land",
+    "size": "Ein großer zotteliger Riese.",
+    "habitat": "In Buschland und Wäldern.",
+    "food": "Beeren, Blätter und magische Früchte.",
+    "special": "Seine großen Füße hinterlassen in modernen Geschichten Spuren.",
+    "origin": "Yowie ist ein moderner australischer Kryptid; Geschichten über ähnliche Waldwesen haben unterschiedliche kulturelle Wurzeln.",
+    "wonder": "Welche Spuren hinterlassen deine Füße?",
+    "color": "121-color.jpg",
+    "line": "121-line.png"
+  },
+  {
+    "name": "Drop Bear",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Australien",
+    "aliases": "",
+    "group": 1,
+    "danger": 0,
+    "motion": "land",
+    "size": "So groß wie ein Koala.",
+    "habitat": "Auf Eukalyptusbäumen.",
+    "food": "Blätter und Zauberkaugummi.",
+    "special": "Unser Koala spielt nur Verstecken.",
+    "origin": "Drop Bear ist eine moderne australische Scherzlegende, kein echtes gefährliches Tier.",
+    "wonder": "Kannst du dich wie ein Koala an einen Baum kuscheln?",
+    "color": "122-color.jpg",
+    "line": "122-line.png"
+  },
+  {
+    "name": "Taniwha",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Von groß bis riesig.",
+    "habitat": "In Flüssen, Seen, Höhlen und im Meer.",
+    "food": "Wasserfrüchte in unserer Fantasie.",
+    "special": "Manche Taniwha gelten als Wächter von Orten und Gemeinschaften.",
+    "origin": "Formen und Bedeutungen unterscheiden sich zwischen Māori-Traditionen. Unser Bild ist eine freie, respektvolle Fantasiefigur.",
+    "wonder": "Wie würdest du auf einen Fluss aufpassen?",
+    "color": "123-color.jpg",
+    "line": "123-line.png"
+  },
+  {
+    "name": "Patupaiarehe",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "fly",
+    "size": "In manchen Geschichten klein, in anderen groß.",
+    "habitat": "In nebligen Bergwäldern.",
+    "food": "In unserer Welt Waldfrüchte.",
+    "special": "In Erzählungen erklingt manchmal ihre Flötenmusik im Nebel.",
+    "origin": "Patupaiarehe sind geheimnisvolle Wald- und Bergwesen Māori unterschiedlicher Regionen.",
+    "wonder": "Welche Musik passt zu einem Nebelwald?",
+    "color": "124-color.jpg",
+    "line": "124-line.png"
+  },
+  {
+    "name": "Ponaturi",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "",
+    "group": 1,
+    "danger": 1,
+    "motion": "swim",
+    "size": "In unserer Fantasie klein wie ein Küstengeist.",
+    "habitat": "Im Meer und an nächtlichen Küsten.",
+    "food": "Wasserfrüchte und Seetang.",
+    "special": "Sie kommen in manchen Überlieferungen nachts an Land.",
+    "origin": "Ponaturi sind Meeresgestalten aus Māori-Erzählungen; ihre Formen variieren.",
+    "wonder": "Welche Muschel würdest du ihnen schenken?",
+    "color": "125-color.jpg",
+    "line": "125-line.png"
+  },
+  {
+    "name": "Ngārara",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "Ngarara;Ngarara-Reptil",
+    "group": 2,
+    "danger": 2,
+    "motion": "land",
+    "size": "In Sagen manchmal riesig.",
+    "habitat": "In Wäldern und an Gewässern.",
+    "food": "Zauberblätter und Früchte.",
+    "special": "Große Reptiliengestalten erscheinen in manchen Geschichten.",
+    "origin": "Ngārara bedeutet auch Reptilien allgemein auf Māori; riesige Reptilienwesen können als Taniwha verstanden werden. Es ist keine einzelne Tierart.",
+    "wonder": "Welche echten kleinen Reptilien kennst du?",
+    "color": "126-color.jpg",
+    "line": "126-line.png"
+  },
+  {
+    "name": "Pouākai",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "Pouakai",
+    "group": 3,
+    "danger": 2,
+    "motion": "fly",
+    "size": "Ein sehr großer Vogel.",
+    "habitat": "Hoch in Bergen und Wäldern.",
+    "food": "In unserer Geschichte Zauberfrüchte.",
+    "special": "Seine großen Flügel tragen ihn über Bergspitzen.",
+    "origin": "Pouākai kommt in Māori-Überlieferungen als mächtiger Vogel vor; manche bringen ihn mit dem ausgestorbenen Haastadler in Verbindung.",
+    "wonder": "Wie breit können deine Arme werden?",
+    "color": "127-color.jpg",
+    "line": "127-line.png"
+  },
+  {
+    "name": "Kurangaituku",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Aotearoa/Neuseeland, Māori",
+    "aliases": "",
+    "group": 2,
+    "danger": 1,
+    "motion": "fly",
+    "size": "Eine menschenähnliche große Vogelgestalt.",
+    "habitat": "In Wäldern und Bergen der Erzählungen.",
+    "food": "Früchte und Samen in unserer Welt.",
+    "special": "Ihre gefiederten Arme erinnern an Vogelflügel.",
+    "origin": "Kurangaituku ist eine Gestalt aus Māori-Erzählungen, besonders bekannt aus Geschichten um Hatupatu.",
+    "wonder": "Wie würdest du ihre Federn ausmalen?",
+    "color": "128-color.jpg",
+    "line": "128-line.png"
+  },
+  {
+    "name": "Menehune",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Hawaiʻi",
+    "aliases": "",
+    "group": 0,
+    "danger": 0,
+    "motion": "land",
+    "size": "Klein wie ein Wichtel.",
+    "habitat": "An Waldwegen, Teichen und in Berglandschaften.",
+    "food": "Süße Früchte und Taro.",
+    "special": "In Geschichten können sie erstaunliche Bauwerke über Nacht errichten.",
+    "origin": "Menehune kommen in hawaiischen Überlieferungen vor; die Geschichte ihrer Einordnung ist vielfältig.",
+    "wonder": "Welches kleine Bauwerk würdest du mitbauen?",
+    "color": "129-color.jpg",
+    "line": "129-line.png"
+  },
+  {
+    "name": "Moʻo",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Hawaiʻi",
+    "aliases": "Moo;Mo’o;Mo'o",
+    "group": 3,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Von eidechsenklein bis riesig.",
+    "habitat": "An Teichen, Flüssen und Wasserfällen.",
+    "food": "Wasserfrüchte und Fische.",
+    "special": "In manchen Geschichten wachen moʻo über Gewässer.",
+    "origin": "Moʻo sind Eidechsen- oder Wassergeister in hawaiischen Überlieferungen. Viele Orte haben eigene Geschichten.",
+    "wonder": "Wie würdest du einen Teich sauber halten?",
+    "color": "130-color.jpg",
+    "line": "130-line.png"
+  },
+  {
+    "name": "Nanaue",
+    "regions": [
+      "Ozeanien"
+    ],
+    "culture": "Hawaiʻi",
+    "aliases": "",
+    "group": 2,
+    "danger": 2,
+    "motion": "swim",
+    "size": "Menschen- oder haigroß.",
+    "habitat": "In Meer und Küstenorten.",
+    "food": "In unserer Welt Zauberfische und Seegras.",
+    "special": "Er kann in Erzählungen Merkmale eines Menschen und Hais vereinen.",
+    "origin": "Nanaue ist eine Figur hawaiischer Überlieferungen, die wir als freundliches Haifischwesen zeigen.",
+    "wonder": "Wie gleitet ein Hai durchs Wasser?",
+    "color": "131-color.jpg",
+    "line": "131-line.png"
+  },
+  {
+    "name": "Ningen",
+    "regions": [
+      "Antarktis"
+    ],
+    "culture": "Moderner Internetmythos, Südlicher Ozean",
+    "aliases": "Antarktis;Internetlegende",
+    "group": 3,
+    "danger": 1,
+    "motion": "swim",
+    "size": "In der modernen Legende riesig.",
+    "habitat": "In erfundenen Geschichten unter antarktischem Eis.",
+    "food": "In unserer Fantasie Eisblüten und Fische.",
+    "special": "Sein heller Körper soll an einen Wal oder menschenähnliches Wesen erinnern.",
+    "origin": "Ningen ist eine moderne Internetlegende aus Japan, kein wissenschaftlich nachgewiesenes Lebewesen und keine indigene antarktische Überlieferung.",
+    "wonder": "Welche Tiere leben wirklich im kalten Meer?",
+    "color": "132-color.jpg",
+    "line": "132-line.png"
+  },
+  {
+    "name": "Zombie",
+    "regions": [
+      "Amerika"
+    ],
+    "culture": "Karibik, besonders Haiti; spätere Popkultur",
+    "aliases": "Zonbi",
+    "group": 2,
+    "danger": 1,
+    "motion": "land",
+    "size": "Menschengroß.",
+    "habitat": "In Geschichten und modernen Fantasiewelten.",
+    "food": "In unserer Version magische Kekse.",
+    "special": "Unsere Figur ist ein schläfriger Märchenfreund, der viel Ruhe braucht.",
+    "origin": "Zonbi gehört zu komplexen haitianischen kulturellen und religiösen Vorstellungen; die Popkultur erzählt andere, oft gruselige Varianten. Hier bewusst ohne Schrecken.",
+    "wonder": "Was hilft dir, wenn du ganz müde bist?",
+    "color": "133-color.jpg",
+    "line": "133-line.png"
+  },
+  {
+    "name": "Krasue",
+    "regions": [
+      "Asien"
+    ],
+    "culture": "Südostasien",
+    "aliases": "Nachtgeist",
+    "group": 1,
+    "danger": 1,
+    "motion": "fly",
+    "size": "In unserer Fantasie klein wie ein Nachtlicht.",
+    "habitat": "In nächtlichen Märchenlandschaften.",
+    "food": "Sternenlicht und Zauberblüten.",
+    "special": "Unser Krasue ist nur ein niedlicher schwebender Mondgeist.",
+    "origin": "In südostasiatischen Geschichten, etwa in Thailand, gibt es eine deutlich unheimlichere Nachtgestalt. Wir verwenden eine freie, sanfte Fantasieinterpretation.",
+    "wonder": "Wohin könnte das kleine Nachtlicht fliegen?",
+    "color": "134-color.jpg",
+    "line": "134-line.png"
+  }
+]

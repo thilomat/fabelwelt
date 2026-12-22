@@ -1,7 +1,7 @@
 {
   "name": "Jannes magische Fabelwelt",
   "short_name": "Fabelwelt",
-  "description": "39 Fabelwesen entdecken, vorlesen und ausmalen",
+  "description": "135 Fabelwesen aus aller Welt entdecken, vorlesen und ausmalen",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
