@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e7f0e2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fabelwelt">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<title>Jannes magische Welt der Fabelwesen</title>
+<style>
+@font-face{font-family:Jost;src:url(jost.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Playfair;src:url(playfair.ttf) format('truetype');font-display:swap}
+:root{--ink:#28493b;--muted:#617260;--cream:#fcfaf1;--sage:#e5efdf;--line:#d5e0d1;--gold:#e5b467;--green:#466b51;--paper:#fffefa;--shadow:0 12px 40px #35583e10}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:18px Jost, 'Trebuchet MS',sans-serif;background:var(--cream)}
+button,input{font:inherit}button{cursor:pointer;touch-action:manipulation;color:inherit}
+button:focus-visible,input:focus-visible{outline:3px solid #bf873c;outline-offset:3px}
+button:disabled{opacity:.55;cursor:default}
+header{background:#e7f0e2;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.header-inner{max-width:1450px;margin:auto;padding:12px 30px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-family:Playfair,Georgia,serif;font-size:23px;font-weight:bold;display:flex;gap:10px;align-items:center}
+.brand-mark{height:42px;width:42px;border-radius:50%;background:#4f775b;color:white;display:grid;place-items:center;font-family:Georgia,serif;font-size:26px}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid #c5d5c0;background:white;border-radius:999px;padding:10px 18px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px}
+.btn:hover,.btn[aria-pressed=true]{background:#e5f1df;border-color:#82a77c}
+.btn.active{background:#4d7659;color:white;border-color:#4d7659}
+.btn.primary{background:#4d7659;color:#fff;border-color:#4d7659}
+.btn.primary:hover{background:#395a43}
+main{max-width:1450px;margin:auto;padding:30px}#detail,#colorPanel{scroll-margin-top:94px}
+.hero-head{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:26px}
+.eyebrow{font-size:15px;letter-spacing:.13em;text-transform:uppercase;color:#67806a;font-weight:700}
+h1,h2,h3{font-family:Playfair,Georgia,serif;line-height:1.16;margin:0}
+h1{font-size:clamp(36px,5vw,62px);letter-spacing:-.025em;margin:8px 0 10px}
+h2{font-size:clamp(29px,4vw,47px)}
+h3{font-size:26px}
+.hero-head p{margin:0;color:var(--muted);max-width:620px}
+#progress{min-width:140px;text-align:right;font-size:15px;color:var(--muted)}
+.progress-track{margin-top:7px;background:#dce7d7;height:10px;border-radius:999px}
+#progressBar{height:100%;border-radius:999px;background:#76a17b;transition:width .25s}
+.section-label{font-size:15px;font-weight:700;color:var(--muted);margin:8px 0 12px}
+.filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.filter{border:1px solid var(--line);border-radius:18px;background:white;padding:13px 10px;min-height:74px;font-size:17px;font-weight:bold;text-align:left;display:flex;align-items:center;gap:10px}
+.filter .symbol{font-size:26px;width:36px;text-align:center;flex:none}
+.filter span:last-child{line-height:1.1}
+.filter small{display:block;color:#71816e;font-size:13px;font-weight:normal;margin-top:4px}
+.filter.active{box-shadow:0 0 0 2px var(--green) inset;background:#e5efdf}
+.detail{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:var(--paper);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);margin-bottom:30px}
+.stage{display:grid;place-items:center;min-height:450px;position:relative;background:radial-gradient(ellipse at 50% 42%,#fff 22%,var(--stage,#e9f2df) 100%);overflow:hidden}
+.stage:after{content:'';position:absolute;bottom:15%;width:48%;height:4%;border-radius:50%;background:#638b6a19;filter:blur(8px);z-index:0}
+.art{width:min(90%,490px);aspect-ratio:1;display:grid;place-items:center;position:relative;z-index:1;mix-blend-mode:multiply}
+.art img{width:100%;height:100%;object-fit:contain;display:block;transform-origin:50% 75%; }
+.motion-fly .art img{animation:fly 4s ease-in-out infinite}
+.motion-swim .art img{animation:swim 5s ease-in-out infinite}
+.motion-land .art img{animation:breathe 3.8s ease-in-out infinite}
+.motion-hop .art img{animation:hop 4s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1.3deg)}}
+@keyframes swim{0%,100%{transform:translateX(-7px) rotate(-2deg)}50%{transform:translateX(7px) rotate(2deg)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.022,.99) translateY(-2px)}}
+@keyframes hop{0%,70%,100%{transform:translateY(0)}82%{transform:translateY(-10px) rotate(1deg)}}
+@keyframes greet{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-18px) rotate(-5deg)}65%{transform:translateY(-10px) rotate(5deg)}}
+.stage.greet .art img{animation:greet .85s ease-in-out}
+.stage button{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:2}
+.spark{position:absolute;color:#d9a64d;z-index:2;pointer-events:none;animation:twinkle 3s ease-in-out infinite;font-size:28px}
+.spark:nth-child(1){top:14%;left:18%;animation-delay:-.8s}.spark:nth-child(2){top:25%;right:14%;animation-delay:-1.6s}.spark:nth-child(3){bottom:24%;left:13%;font-size:20px}
+@keyframes twinkle{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}
+.paused .art img,.paused .spark{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.art img,.spark{animation:none!important}*{scroll-behavior:auto!important}}
+.info{padding:28px 32px;display:flex;flex-direction:column;justify-content:center}
+.info .topline{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
+.kicker{font-size:15px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--muted)}
+.favorite{border:1px solid #d5e0d1;border-radius:50%;width:47px;height:47px;display:grid;place-items:center;background:white;font-size:26px;flex:none}
+.favorite[aria-pressed=true]{color:#b24f66;background:#fff0f2;border-color:#e1b5b9}
+.badge{font-size:15px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;background:#f4f3e8;margin:13px 0 9px;width:fit-content;font-weight:bold}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;background:var(--danger);flex:none}
+.facts{display:grid;gap:11px;margin:12px 0 18px}
+.fact{display:grid;grid-template-columns:38px 1fr;gap:10px}
+.fact-icon{font-size:22px;display:grid;place-items:center;height:36px;width:36px;border-radius:12px;background:#edf3e9}
+.fact strong{display:block;font-size:15px;color:#527358;line-height:1}
+.fact p{margin:5px 0 0;line-height:1.38;font-size:17px}
+.wonder{padding:13px 16px;border-radius:15px;background:#f5eddb;color:#765a37;font-size:17px;line-height:1.4;margin-bottom:18px}
+.wonder strong{display:block;font-size:14px;letter-spacing:.035em}
+.actions{display:flex;gap:7px;flex-wrap:wrap}
+.prevnext{display:flex;justify-content:space-between;gap:12px;margin:0 0 25px}
+.gallery-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0}
+.gallery-head h2{font-size:32px}
+.search{border:1px solid var(--line);background:#fff;border-radius:999px;padding:11px 16px;min-width:180px;max-width:100%;font-size:16px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:14px}
+.creature-card{border:1px solid var(--line);border-radius:20px;background:#fff;overflow:hidden;padding:0;text-align:left;transition:transform .15s,box-shadow .15s}
+.creature-card:hover{transform:translateY(-3px);box-shadow:0 7px 20px #33593e18}
+.creature-card.selected{outline:2px solid #4d7659;outline-offset:2px}
+.thumb{background:var(--pale);aspect-ratio:1;display:grid;place-items:center;position:relative}
+.thumb img{width:92%;height:92%;object-fit:contain;mix-blend-mode:multiply}
+.card-info{padding:11px 12px 13px}
+.card-info strong{display:block;font-size:18px;line-height:1.2}
+.card-info small{color:#697a69;font-size:13px;display:flex;align-items:center;gap:5px;margin-top:5px}
+.card-info .dot{width:9px;height:9px}
+.heart-mini{position:absolute;right:9px;top:7px;color:#b24f66;font-size:22px}
+#empty{text-align:center;padding:35px;color:var(--muted)}
+footer{max-width:1450px;margin:auto;padding:34px 30px 45px;color:var(--muted);font-size:14px;line-height:1.5}
+footer details{border-top:1px solid var(--line);padding-top:18px}
+footer summary{cursor:pointer}
+#colorPanel[hidden],#discoverPanel[hidden]{display:none}
+.color-workspace{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:25px;border:1px solid var(--line);border-radius:24px;padding:26px;background:white;box-shadow:var(--shadow);margin-bottom:24px}
+.color-paper{width:min(100%,660px);aspect-ratio:1;position:relative;margin:0 auto;border:1px solid #d6dfd1;background:white;border-radius:18px;overflow:hidden;touch-action:none}
+.color-paper canvas,.color-paper img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.color-paper img{pointer-events:none;mix-blend-mode:multiply}
+.color-paper canvas{touch-action:none;cursor:crosshair}
+.color-tools h2{font-size:35px;margin-bottom:12px}
+.color-tools p{font-size:16px;line-height:1.45;color:var(--muted)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 22px}
+.swatch{width:100%;aspect-ratio:1;border:3px solid white;box-shadow:0 0 0 1px #bbc8bc;border-radius:50%;color:#000}
+.swatch.chosen{box-shadow:0 0 0 3px #26493e}
+.color-tools input[type=range]{width:100%;accent-color:var(--green)}
+.color-tools .btn{width:100%;margin-top:8px}
+#printPage{display:none}
+@media print{body{background:white}header,main,footer{display:none!important}#printPage{display:block;color:#222;text-align:center}#printPage h1{font:32px Georgia;margin:15mm 0 10mm}#printPage img{width:178mm;height:178mm;object-fit:contain} @page{size:A4 portrait;margin:8mm}}
+@media(max-width:900px){.hero-head{align-items:flex-start}.detail{grid-template-columns:1fr}.stage{min-height:370px}.art{width:min(80%,420px)}.filters{grid-template-columns:repeat(3,1fr)}.info{padding:22px}.color-workspace{grid-template-columns:1fr}.color-tools{max-width:600px;width:100%;margin:auto}.swatches{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:600px){main{padding:16px}.header-inner{padding:10px 16px}.brand{font-size:17px}.brand-mark{width:34px;height:34px}.hero-head{display:block}#progress{text-align:left;margin-top:14px}.filters{grid-template-columns:repeat(2,1fr)}.filter{min-height:64px}.stage{min-height:310px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.info{padding:19px}.swatches{grid-template-columns:repeat(4,1fr)}.color-workspace{padding:12px}nav .btn{padding:8px 12px;font-size:15px}.gallery-head h2{font-size:26px}}
+
+body{-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+header{padding-top:env(safe-area-inset-top);}
+.header-inner{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+main,footer{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+footer{padding-bottom:calc(45px + env(safe-area-inset-bottom))}
+button,input{-webkit-tap-highlight-color:transparent}
+.btn,.favorite,.swatch{min-height:44px}
+.search{font-size:16px;min-height:44px;max-width:100%}
+button:active{filter:brightness(.96)}
+.color-paper{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.color-paper canvas{display:block}
+#saveNotice,#offlineStatus{font-size:15px;line-height:1.45;color:var(--muted)}
+@media(max-width:600px){
+ header{position:relative}
+ .header-inner{gap:10px}
+ nav{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ nav #motionToggle{grid-column:1/-1}
+ nav .btn{font-size:16px;padding:8px 9px;min-height:44px}
+ .stage{min-height:0;aspect-ratio:1/1}
+ .stage .art{width:min(90%,420px)}
+ .stage button{bottom:12px}
+ .info .actions .btn{flex-grow:1}
+ .gallery-head{flex-wrap:wrap;gap:10px}
+ .gallery-head .actions{flex-wrap:wrap;width:100%}
+ .gallery-head .search{width:100%}
+ .filter small{font-size:14px}
+ .filter{font-size:16px}
+ #detail,#colorPanel{scroll-margin-top:12px}
+ .prevnext .btn{padding:10px;flex:1;font-size:15px}
+ .color-tools .btn{min-height:48px}
+}
+@media(min-width:601px) and (max-width:1050px){
+ .header-inner{padding:12px 20px}
+ .detail{grid-template-columns:1fr 1fr}
+ .stage{min-height:380px}
+ .info{padding:20px}
+ .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .color-workspace{grid-template-columns:minmax(0,1fr) minmax(200px,270px);gap:14px;padding:16px;align-items:start}
+ .swatches{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:601px) and (max-width:780px) and (orientation:portrait){
+ .detail,.color-workspace{grid-template-columns:1fr}
+ .stage{min-height:360px}.swatches{grid-template-columns:repeat(8,1fr)}
+}
+@media(max-width:360px){.brand{font-size:16px}.filter{padding:8px 5px;gap:3px}.filter .symbol{font-size:20px;width:25px}.swatches{gap:8px}}
+.install{display:flex;align-items:center;gap:12px;max-width:1450px;margin:auto;padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:#f5eddb;color:#6b4f2c;font-size:16px;line-height:1.35}
+.install[hidden],.install .btn[hidden]{display:none}.install span{flex:1}.install .btn{flex:none}
+#installClose{padding:0;width:44px}
+.thumb .painted{position:absolute;left:4%;top:4%}
+</style>
+</head>
+<body>
+<header><div class="header-inner"><div class="brand"><div class="brand-mark">✦</div> Jannes Fabelwelt</div><nav aria-label="Ansicht"><button id="discoverTab" class="btn active">📖 Entdecken</button><button id="colorTab" class="btn">🎨 Ausmalen</button><button id="motionToggle" class="btn" aria-pressed="false">Bewegung pausieren</button></nav></div></header>
+<div id="install" class="install" hidden><span id="installText"></span><button id="installGo" class="btn primary" hidden>Installieren</button><button id="installClose" class="btn" aria-label="Hinweis schließen">✕</button></div>
+<main>
+<div class="hero-head"><div><div class="eyebrow">Jannes magische Welt</div><h1>Entdecke die Fabelwesen!</h1><p>Von winzigen Feen bis zu riesigen Drachen. Wähle ein Wesen und lerne es kennen.</p></div><div id="progress"><span id="progressText">1 von 39 entdeckt</span><div class="progress-track"><div id="progressBar"></div></div></div></div>
+<div class="filters" id="filters" aria-label="Größe"></div>
+<section id="discoverPanel">
+<div class="detail" id="detail">
+<div id="stage" class="stage"><span class="spark" aria-hidden="true">✦</span><span class="spark" aria-hidden="true">✧</span><span class="spark" aria-hidden="true">✦</span><div class="art"><img id="heroImg" alt=""></div><button id="greet" class="btn" aria-label="Fabelwesen begrüßen">✦ Hallo sagen!</button></div>
+<div class="info"><div class="topline"><span id="groupName" class="kicker"></span><button id="favorite" class="favorite" aria-label="Als Liebling speichern" aria-pressed="false">♡</button></div><h2 id="creatureName"></h2><div class="badge" id="dangerBadge"><span class="dot"></span><span id="dangerText"></span></div><div id="facts" class="facts"></div><div class="wonder"><strong>DEINE ENTDECKERFRAGE</strong><span id="wonderText"></span></div><div class="actions"><button id="read" class="btn primary">🔊 Vorlesen</button><button id="openColor" class="btn">🎨 Ausmalen</button><button id="printOutline" class="btn">Malbild drucken</button></div><p id="voiceNotice" role="status" hidden></p></div>
+</div>
+<div class="prevnext"><button id="prev" class="btn">‹ Vorheriges Wesen</button><button id="next" class="btn">Nächstes Wesen ›</button></div>
+</section>
+<section id="colorPanel" hidden><div class="color-workspace"><div class="color-paper"><canvas id="paint" width="900" height="900" aria-label="Malfläche"></canvas><img id="outline" alt="Schwarz-Weiß-Ausmalbild"></div><div class="color-tools"><div class="kicker">Malatelier</div><h2 id="paintTitle"></h2><p>Such dir eine Farbe aus und male mit der Maus oder dem Finger. Die schwarzen Konturen bleiben sichtbar. Dein Bild bleibt automatisch gespeichert.</p><p id="keepNotice" role="status" hidden></p><div id="swatches" class="swatches" aria-label="Farben"></div><label for="brush">Pinselgröße</label><input id="brush" type="range" min="5" max="90" value="28"><button id="eraser" class="btn" aria-pressed="false">Radiergummi</button><button id="undo" class="btn">Letzten Strich zurück</button><button id="reset" class="btn">Neu beginnen</button><button id="saveColor" class="btn primary">Mein Bild speichern / teilen</button><p id="saveNotice" role="status" hidden></p><button id="printColor" class="btn">Mein Bild drucken</button><button id="printBlank" class="btn">Leeres Malbild drucken</button></div></div></section>
+<div class="gallery-head"><h2 id="galleryTitle">Alle Fabelwesen</h2><div class="actions"><button id="favoritesOnly" class="btn" aria-pressed="false">♡ Meine Lieblinge</button><input id="search" class="search" type="search" placeholder="Wesen suchen …" aria-label="Wesen suchen"></div></div><div class="gallery" id="gallery"></div><div id="empty" hidden>Hier ist gerade kein Fabelwesen. Wähle eine andere Gruppe oder suche nach einem anderen Namen.</div>
+</main>
+<footer><details><summary>Für die Großen · Hinweise</summary><p>Alle Wesen sind Figuren aus Sagen, unterschiedlichen Kulturkreisen oder frei erfunden. Größen, Nahrung, Lebensraum und Gefährlichkeit sind kindgerechte Vorstellungen für diese Fantasiewelt. Sie sind keine Angaben über reale Tiere.</p><p>Die Zoo-Botanica Aventurica (PDF-S. 48–54 und 75) diente ergänzend als Anregung für klassische Motive wie Drachen, Feen und Greifen. Alle Texte und Illustrationen sind eigenständig. Lieblinge, Entdeckungen und ausgemalte Bilder werden nur auf diesem Gerät gespeichert. Wird die App gelöscht, sind sie weg. Besonders schöne Bilder am besten über „Mein Bild speichern / teilen“ sichern. Für das Vorlesen wird eine deutsche Systemstimme verwendet, sofern sie verfügbar ist.</p><p><strong>Auf iPhone oder iPad:</strong> In Safari auf Teilen und dann „Zum Home-Bildschirm“ tippen. Anschließend lässt sich die Fabelwelt direkt vom Home-Bildschirm öffnen.</p><p><strong>Auf Android:</strong> In Chrome auf „Installieren“ tippen oder im Menü (⋮) „Zum Startbildschirm hinzufügen“ wählen.</p><p id="offlineStatus" role="status">Die Offline-Verfügbarkeit wird geprüft.</p></details></footer>
+<div id="printPage"><h1 id="printName"></h1><img id="printImage" alt=""></div>
+<script>
+const creatures=[{"name":"Blumenfee","group":0,"danger":0,"size":"So klein wie ein Schmetterling.","habitat":"Zwischen duftenden Blumen, auf Wiesen und in bunten Gärten.","food":"Süßer Blütennektar und winzige Tropfen Morgentau.","special":"Mit einem leisen Flügelschlag lässt sie Blumen aufblühen.","origin":"Feen kommen in vielen europäischen Märchen vor. Diese Blumenfee ist eine eigene Fantasiefigur.","wonder":"Welche Blume würdest du ihr als Zuhause schenken?","motion":"fly","color":"00-color.jpg","line":"00-line.png"},{"name":"Wichtel","group":0,"danger":0,"size":"Ungefähr so groß wie deine Hand.","habitat":"In Wurzelhöhlen und kleinen Häuschen unter Pilzen.","food":"Beeren, Nüsse und winzige Honigbrote.","special":"Wichtel können aus kleinen Zweigen und Blättern wunderschöne Dinge bauen.","origin":"Wichtel sind besonders aus nordischen und mitteleuropäischen Geschichten bekannt.","wonder":"Was könnte in seinem kleinen Rucksack sein?","motion":"land","color":"01-color.jpg","line":"01-line.png"},{"name":"Kobold","group":0,"danger":1,"size":"So groß wie ein Kuscheltier.","habitat":"In alten Baumstämmen, Dachböden oder versteckten Ecken.","food":"Äpfel, Pilze und ein Stückchen Kuchen.","special":"Er liebt harmlose Streiche und versteckt manchmal einen Gegenstand.","origin":"Kobolde gehören zu vielen deutschen und europäischen Sagen.","wonder":"Was würde dieser kleine Spaßvogel wohl verstecken?","motion":"land","color":"02-color.jpg","line":"02-line.png"},{"name":"Wolpertinger","group":0,"danger":0,"size":"Etwa so groß wie ein Kaninchen.","habitat":"In den Wäldern und auf den Wiesen der Berge.","food":"Kräuter, Karotten und Waldbeeren.","special":"Er hat Merkmale von verschiedenen Tieren und kann in unserer Geschichte kleine Hüpfflüge machen.","origin":"Der Wolpertinger ist ein Fabeltier aus Bayern und dem Alpenraum.","wonder":"Welche drei Tiermerkmale entdeckst du?","motion":"hop","color":"03-color.jpg","line":"03-line.png"},{"name":"Taschendrache","group":0,"danger":0,"size":"Passt zusammengerollt in eine große Tasche.","habitat":"In gemütlichen Moosnestern und warmen Felsspalten.","food":"Süße Früchte und knusprige Nüsse.","special":"Er pustet kleine, ungefährliche Zauberfunken, wenn er sich freut. Sein Ei glänzt wie ein Edelstein.","origin":"Eine frei erfundene Mini-Drachenart für dieses Buch.","wonder":"Welche Farbe hätten seine Zauberfunken?","motion":"fly","color":"04-color.jpg","line":"04-line.png"},{"name":"Glühwürmchenfee","group":0,"danger":0,"size":"Kaum größer als ein Glühwürmchen.","habitat":"Auf Blumenwiesen und in stillen, warmen Sommernächten.","food":"Nektar und süße Tautropfen.","special":"Ihr Licht leuchtet wie eine winzige Laterne, wenn es dunkel wird.","origin":"Ein eigenes Fantasiewesen, angeregt von Feenmärchen und Glühwürmchen.","wonder":"Wie viele kleine Lichter kannst du dir auf einer Wiese vorstellen?","motion":"fly","color":"05-color.jpg","line":"05-line.png"},{"name":"Moosmännchen","group":0,"danger":0,"size":"So hoch wie ein kleiner Pilz.","habitat":"Auf weichen Moosflächen im feuchten Wald.","food":"Beeren, Samen und Tau.","special":"Es kann sich so gut zwischen Blättern verstecken, dass es fast unsichtbar wird.","origin":"Von europäischen Waldgeistergeschichten inspirierte Fantasiefigur.","wonder":"Welche Farben braucht es, um sich im Wald zu verstecken?","motion":"land","color":"06-color.jpg","line":"06-line.png"},{"name":"Irrlicht","group":0,"danger":1,"size":"Ein Lichtpünktchen wie eine kleine Laterne.","habitat":"Über verwunschenen Tümpeln und feuchten Wiesen.","food":"In unserer Geschichte sammelt es Mondschein.","special":"Es tanzt über der Wiese. Man schaut ihm lieber vom sicheren Weg aus zu.","origin":"Irrlichter kommen in alten europäischen Geschichten über geheimnisvolle Lichter vor.","wonder":"Kannst du mit dem Finger eine tanzende Lichtspur malen?","motion":"fly","color":"07-color.jpg","line":"07-line.png"},{"name":"Alraunenmännchen","group":0,"danger":1,"size":"So klein wie eine große Möhre.","habitat":"Unter der Erde in einem verzauberten Kräutergarten.","food":"Regenwasser und die Wärme der Sonne.","special":"Seine grünen Blätter wachsen wie eine lustige Frisur.","origin":"Alraunen sind Pflanzen, um die sich alte Sagen ranken. Unser Männchen ist erfunden.","wonder":"Welche Blätterfrisur würdest du ihm malen?","motion":"land","color":"08-color.jpg","line":"08-line.png"},{"name":"Phönix","group":1,"danger":0,"size":"So groß wie ein großer Papagei.","habitat":"In warmen Bergen und auf sonnigen Felsen.","food":"Sonnenreife Früchte und in unserer Welt goldenes Sonnenlicht.","special":"Der Zaubervogel kann nach langer Zeit wieder jung werden und neu beginnen.","origin":"Feuervögel und der Phönix sind in vielen alten Kulturen bekannt.","wonder":"Wie sehen seine Federn im Sonnenuntergang aus?","motion":"fly","color":"09-color.jpg","line":"09-line.png"},{"name":"Kitsune","group":1,"danger":1,"size":"So groß wie ein Fuchs.","habitat":"In verwunschenen Wäldern und zwischen alten Schreinen.","food":"Beeren und kleine Leckerbissen aus der Fantasiewelt.","special":"Der magische Fuchs kann seine Gestalt verändern. Manche haben bis zu neun Schwänze.","origin":"Kitsune sind Fuchsfiguren aus japanischen Geschichten und Überlieferungen.","wonder":"Wie viele Schwänze entdeckst du?","motion":"hop","color":"10-color.jpg","line":"10-line.png"},{"name":"Feuersalamander","group":1,"danger":1,"size":"Etwa so lang wie ein Unterarm.","habitat":"Bei warmen Vulkanfelsen und magischen Feuerstellen.","food":"Kleine Zauberinsekten und warme Früchte.","special":"Anders als echte Salamander fühlt sich dieser magische Salamander in Zauberflammen wohl.","origin":"In alten europäischen Erzählungen gilt der Salamander als Feuerwesen. Diese Variante ist magisch.","wonder":"Welche warmen Farben möchtest du für seine Flecken verwenden?","motion":"land","color":"11-color.jpg","line":"11-line.png"},{"name":"Waldgnom","group":1,"danger":0,"size":"So groß wie ein kleiner Hocker.","habitat":"Unter Bäumen, in Wurzelhöhlen und Pilzhäuschen.","food":"Nüsse, Brot und Waldbeeren.","special":"Er kennt beinahe jedes Blatt und jede Baumwurzel in seinem Wald.","origin":"Gnome sind aus europäischen Fantasie- und Naturgeistergeschichten bekannt.","wonder":"Was würdest du mit ihm im Wald entdecken?","motion":"land","color":"12-color.jpg","line":"12-line.png"},{"name":"Mondhase","group":1,"danger":0,"size":"So groß wie ein Kaninchen.","habitat":"In einem silbernen Zaubergarten auf dem Mond.","food":"Sternenbeeren und Mondkräuter.","special":"Sein Fell schimmert im Mondlicht.","origin":"Geschichten vom Hasen auf dem Mond gibt es unter anderem in China und Japan.","wonder":"Was könnte auf dem Mond wachsen?","motion":"hop","color":"13-color.jpg","line":"13-line.png"},{"name":"Elfe","group":1,"danger":0,"size":"So groß wie ein kleines Kind.","habitat":"In lichten Wäldern, zwischen Farnen und Blumen.","food":"Nüsse, Früchte und Kräutertee.","special":"Sie versteht in unserer Geschichte die Sprache der Waldtiere.","origin":"Elfen treten in vielen nord- und mitteleuropäischen Sagen auf.","wonder":"Mit welchem Waldtier würde sie sich zuerst unterhalten?","motion":"land","color":"14-color.jpg","line":"14-line.png"},{"name":"Kappa","group":1,"danger":1,"size":"Etwa so groß wie ein kleiner Hund.","habitat":"In Flüssen und Tümpeln Japans.","food":"Besonders gern Gurken, in unserem Buch auch Wasserpflanzen.","special":"Auf seinem Kopf trägt er eine kleine Mulde mit Wasser.","origin":"Kappa sind Wasserwesen aus japanischen Volksgeschichten. Unser Kappa ist freundlich und scheu.","wonder":"Wie würdest du seinen kleinen Teich gestalten?","motion":"swim","color":"15-color.jpg","line":"15-line.png"},{"name":"Basilisk","group":1,"danger":2,"size":"So groß wie eine Eidechse oder ein kleines Huhn.","habitat":"In sonnigen Felshöhlen und alten Gärten.","food":"In unserer Welt kleine Zauberinsekten und Beeren.","special":"In alten Sagen hat er einen sehr mächtigen Blick. Unser Basilisk zaubert damit glänzende Steine.","origin":"Der Basilisk gehört zu den Fabeltieren aus antiken und mittelalterlichen Geschichten.","wonder":"Wie viele glitzernde Zaubersteine könnte er sammeln?","motion":"land","color":"16-color.jpg","line":"16-line.png"},{"name":"Grimalkin","group":1,"danger":1,"size":"So groß wie eine Hauskatze.","habitat":"In gemütlichen Zauberhäusern und auf sonnigen Fensterbänken.","food":"Katzenfutter aus der Fantasiewelt und kleine Fischhäppchen.","special":"Beim Schnurren entstehen kleine Sternchen.","origin":"Grimalkin ist ein alter englischer Katzenname, der auch in magischen Geschichten vorkommt.","wonder":"Wo wäre ihr liebster Schlafplatz?","motion":"land","color":"17-color.jpg","line":"17-line.png"},{"name":"Einhorn","group":2,"danger":0,"size":"So groß wie ein Pferd.","habitat":"Auf Blumenwiesen und in geheimen Zauberwäldern.","food":"Gräser, Kräuter, Beeren und Äpfel.","special":"Seinem Horn werden in Geschichten magische und heilende Kräfte zugeschrieben.","origin":"Einhorn-Geschichten sind seit langer Zeit in Europa und anderen Regionen bekannt.","wonder":"Welche Farbe soll seine Mähne haben?","motion":"hop","color":"18-color.jpg","line":"18-line.png"},{"name":"Pegasus","group":2,"danger":0,"size":"Ein Pferd mit großen Flügeln.","habitat":"Auf Bergwiesen und zwischen weichen Wolken.","food":"Frisches Gras, Äpfel und Karotten.","special":"Er kann hoch über die Berge fliegen und in Wolken baden.","origin":"Pegasus ist das berühmte Flügelpferd der griechischen Mythologie.","wonder":"Wohin würdest du mit Pegasus fliegen?","motion":"fly","color":"19-color.jpg","line":"19-line.png"},{"name":"Meerjungfrau","group":2,"danger":0,"size":"Ungefähr so groß wie ein Mensch.","habitat":"In Korallenriffen, geheimen Buchten und unter dem Meeresspiegel.","food":"In unserer Welt Meeresalgen, Muscheln und Meeresfrüchte.","special":"Ihr Fischschwanz hilft ihr beim Tauchen. Sie kann unter Wasser singen.","origin":"Meerjungfrauen kommen in Geschichten aus vielen Küstenregionen der Welt vor.","wonder":"Welche Schätze könnte sie unter Wasser finden?","motion":"swim","color":"20-color.jpg","line":"20-line.png"},{"name":"Zentaur","group":2,"danger":1,"size":"Etwa so groß wie ein Mensch auf einem Pferd.","habitat":"Auf weiten Wiesen und in alten Bergwäldern.","food":"Früchte, Getreide, Kräuter und Gemüse.","special":"Er hat den Oberkörper eines Menschen und den Körper eines Pferdes.","origin":"Zentauren stammen aus der griechischen Mythologie.","wonder":"Wobei könnte ihm sein Pferdekörper helfen?","motion":"hop","color":"21-color.jpg","line":"21-line.png"},{"name":"Faun","group":2,"danger":1,"size":"So groß wie ein kleiner Mensch.","habitat":"Im Wald, auf Lichtungen und auf grünen Hügeln.","food":"Beeren, Nüsse und süße Früchte.","special":"Mit seinen Ziegenbeinen kann er besonders gut hüpfen. Er liebt Musik.","origin":"Faune sind Naturwesen aus der römischen Mythologie.","wonder":"Welches Lied würde er auf seiner Flöte spielen?","motion":"hop","color":"22-color.jpg","line":"22-line.png"},{"name":"Yeti","group":2,"danger":1,"size":"Größer als ein erwachsener Mensch.","habitat":"Im verschneiten Himalaya und in warmen Schneehöhlen.","food":"In unserer Geschichte Wurzeln, Beeren und warme Suppe.","special":"Sein dickes Fell hält ihn bei eisiger Kälte schön warm.","origin":"Der Yeti ist ein sagenhaftes Bergwesen aus der Himalaya-Region.","wonder":"Welche Fußspuren würde er im Schnee hinterlassen?","motion":"land","color":"23-color.jpg","line":"23-line.png"},{"name":"Selkie","group":2,"danger":0,"size":"Etwa so groß wie eine Robbe.","habitat":"An felsigen Küsten und im kühlen Meer.","food":"Fisch und kleine Meeresbewohner.","special":"In Sagen kann ein Selkie sein Robbenfell ablegen und Menschengestalt annehmen.","origin":"Selkies kommen besonders in schottischen und irischen Küstengeschichten vor.","wonder":"Wie fühlt sich wohl das magische Robbenfell an?","motion":"swim","color":"24-color.jpg","line":"24-line.png"},{"name":"Sphinx","group":2,"danger":1,"size":"So groß wie ein Löwe.","habitat":"In alten Tempelgärten und sonnigen Wüsten.","food":"In unserem Zauberland Früchte und magische Sternenkekse.","special":"Die Sphinx verbindet Merkmale von Löwe und Mensch. Unser Rätsellöwe liebt Fragen.","origin":"Sphinxe gibt es unter anderem in der ägyptischen und griechischen Mythologie.","wonder":"Kannst du dir ein Rätsel für die Sphinx ausdenken?","motion":"land","color":"25-color.jpg","line":"25-line.png"},{"name":"Qilin","group":2,"danger":0,"size":"So groß wie ein Hirsch oder Pferd.","habitat":"In himmlischen Gärten und friedlichen Wäldern.","food":"Weiche Kräuter, Blätter und magische Früchte.","special":"Es gilt als friedliches Glückswesen und bringt in Geschichten gute Zeichen.","origin":"Das Qilin ist ein sagenhaftes Wesen aus China und Ostasien.","wonder":"Wie würde ein Tier aussehen, das Glück bringt?","motion":"hop","color":"26-color.jpg","line":"26-line.png"},{"name":"Greif","group":3,"danger":2,"size":"So groß wie ein Pferd mit riesigen Flügeln.","habitat":"Auf hohen Felsen und in großen Bergnestern.","food":"In unserer Welt Fische und magische Waldfrüchte.","special":"Er vereint die Kraft eines Löwen mit den Flügeln und dem Blick eines Adlers.","origin":"Greife sind aus alten Geschichten und Bildern Europas und Asiens bekannt.","wonder":"Was könnte er von ganz oben entdecken?","motion":"fly","color":"27-color.jpg","line":"27-line.png"},{"name":"Hippogreif","group":3,"danger":1,"size":"Ein großes Flügelwesen mit Pferdehinterkörper.","habitat":"Auf Bergwiesen und einsamen Felsplateaus.","food":"Gräser, Früchte und Zauberfische.","special":"Vorne erinnert er an einen Adler, hinten an ein Pferd. Er ist ein schneller Flieger.","origin":"Der Hippogreif ist aus europäischen fantastischen Erzählungen bekannt.","wonder":"Welche Tiere erkennst du in ihm?","motion":"fly","color":"28-color.jpg","line":"28-line.png"},{"name":"Feuerdrache","group":3,"danger":3,"size":"So groß wie ein kleines Haus.","habitat":"In warmen Berghöhlen und bei Vulkanen.","food":"In unserer Welt große Früchte und magische Glutbeeren.","special":"Er kann Zauberfeuer pusten und liebt magische, warme Orte. Besucher lassen ihm viel Platz.","origin":"Feuerspeiende Drachen sind aus vielen europäischen Sagen und Märchen bekannt.","wonder":"Wie würde sein gemütliches Drachennest aussehen?","motion":"fly","color":"29-color.jpg","line":"29-line.png"},{"name":"Eisdrache","group":3,"danger":2,"size":"So groß wie ein kleines Haus.","habitat":"In Schneelandschaften, Eishöhlen und hohen Bergen.","food":"Eisbeeren und in unserer Geschichte kühle Zauberfrüchte.","special":"Sein Atem lässt im Fantasieland hübsche Schneeflocken entstehen. Seine Eier schimmern eisblau.","origin":"Eine moderne Fantasie-Drachenart für diese magische Welt.","wonder":"Welche Eiskristalle könnte er in die Luft zaubern?","motion":"fly","color":"30-color.jpg","line":"30-line.png"},{"name":"Chinesischer Himmelsdrache","group":3,"danger":0,"size":"So lang wie mehrere Autos.","habitat":"Zwischen Wolken, Flüssen und himmlischen Palästen.","food":"In unserer Fantasiewelt Wolkentau und magische Früchte.","special":"Er kann ohne Flügel durch die Wolken gleiten und gilt oft als Glücksbringer.","origin":"Chinesische Drachen sind wichtige Gestalten chinesischer Überlieferungen, oft mit Wasser und Regen verbunden.","wonder":"Welche Wolkenformen kann er wohl machen?","motion":"fly","color":"31-color.jpg","line":"31-line.png"},{"name":"Baumriese","group":3,"danger":0,"size":"So hoch wie ein großer Baum.","habitat":"In uralten Zauberwäldern.","food":"Sonnenlicht, Wasser und Nährstoffe aus der Erde.","special":"Seine Äste bieten Vögeln ein Zuhause. In unserer Welt kann er langsam spazieren.","origin":"Eine eigene Fantasiefigur, angelehnt an Geschichten über lebende Bäume.","wonder":"Wer könnte alles in seinen Zweigen wohnen?","motion":"land","color":"32-color.jpg","line":"32-line.png"},{"name":"Bergtroll","group":3,"danger":2,"size":"So groß wie ein kleines Haus.","habitat":"In Steingrotten und zwischen mächtigen Bergen.","food":"Riesige Pilze, Wurzeln und Bergbeeren.","special":"Er ist sehr kräftig und sieht fast wie ein Felsen aus. Wenn er schläft, schnarcht er leise wie Wind.","origin":"Trolle sind bekannte Wesen in nordischen Märchen und Sagen.","wonder":"Welche Steine würde er sammeln?","motion":"land","color":"33-color.jpg","line":"33-line.png"},{"name":"Zyklop","group":3,"danger":2,"size":"Ein Riese, größer als ein Mensch.","habitat":"In Bergtälern und großen gemütlichen Höhlen.","food":"Große Brote, Obst und Gemüse.","special":"Er hat ein großes Auge. Unser Zyklop ist ein freundlicher, sehr kräftiger Baumeister.","origin":"Zyklopen sind einäugige Riesen aus der griechischen Mythologie.","wonder":"Was könnte er aus großen Steinen bauen?","motion":"land","color":"34-color.jpg","line":"34-line.png"},{"name":"Nessie","group":3,"danger":0,"size":"So lang wie ein großes Boot.","habitat":"Im Loch Ness, einem tiefen See in Schottland.","food":"In unserer Geschichte Wasserpflanzen und Fische.","special":"Mit ihrem langen Hals kann sie aus dem Wasser gucken, ohne ganz aufzutauchen.","origin":"Die Geschichten um das Loch-Ness-Wesen sind eine moderne schottische Legende. Seine Existenz ist nicht belegt.","wonder":"Welche Wellen macht sie beim Schwimmen?","motion":"swim","color":"35-color.jpg","line":"35-line.png"},{"name":"Kraken","group":3,"danger":3,"size":"In Sagen so groß wie ein Schiff.","habitat":"Im tiefen, weiten Meer.","food":"In unserer Welt Fische, Muscheln und Zauberalgen.","special":"Acht kräftige Arme helfen ihm, Dinge zu greifen. Man lässt ihm im Meer genügend Platz.","origin":"Der Kraken ist ein riesiges Meereswesen aus nordischen Seefahrergeschichten.","wonder":"Kannst du alle acht Arme zählen?","motion":"swim","color":"36-color.jpg","line":"36-line.png"},{"name":"Vogel Roch","group":3,"danger":2,"size":"Ein Vogel mit Flügeln so breit wie ein Haus.","habitat":"Auf hohen, abgelegenen Inselbergen.","food":"In unserer Welt große Früchte und Fische.","special":"Seine Flügel sind so mächtig, dass ein Flügelschlag die Blätter rascheln lässt.","origin":"Der riesige Vogel Roch oder Ruch kommt in Erzählungen des Nahen Ostens vor, etwa in Sindbads Reisen.","wonder":"Wie groß wäre ein Ei eines solchen Vogels?","motion":"fly","color":"37-color.jpg","line":"37-line.png"},{"name":"Leviathan","group":3,"danger":3,"size":"Ein gewaltiges, schlangenartiges Meereswesen.","habitat":"In den tiefsten Bereichen der Fantasiemeere.","food":"In unserem Buch große Schwärme von Zauberfischen und Meeresalgen.","special":"Sein riesiger Körper zieht Wellen hinter sich her. Von weit weg sieht er wunderschön aus.","origin":"Der Leviathan ist ein mächtiges Meereswesen aus alten biblischen Überlieferungen.","wonder":"Wie viele Farben hätte sein schimmerndes Schuppenkleid?","motion":"swim","color":"38-color.jpg","line":"38-line.png"}];
+const groups=['Winzig kleine Wesen','Kleine Wesen','Mittelgroße Wesen','Große und riesige Wesen'];
+const pales=['#e5f2e0','#fff0d6','#e2f1f8','#f1e7f9'];
+const groupIcons=['✦','🍄','🌿','⛰️'];
+const danger=['Lieb und zutraulich','Scheu oder frech','Lieber Abstand halten','Sehr stark – viel Abstand'];
+const dangerColors=['#3d9758','#d0a319','#de7a28','#b94d5e'];
+const labels=[['📏','Größe','size'],['🌿','Lebensraum','habitat'],['🍎','Nahrung','food'],['✨','Besonderheit','special'],['📚','Woher kennen wir mich?','origin']];
+const $=id=>document.getElementById(id);
+function load(key){try{return new Set(JSON.parse(localStorage.getItem('jannes-fabelwelt-'+key)||'[]'));}catch{return new Set()}}
+function save(key,data){try{localStorage.setItem('jannes-fabelwelt-'+key, JSON.stringify([...data]))}catch{}}
+let chosen=4,group=-1,mode='discover',favorites=load('favorites'),seen=load('seen'),favOnly=false,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let query='', color='#f59caf',erasing=false,painting=false,history=[],last=null,activePointer=null;
+const canvas=$('paint'),ctx=canvas.getContext('2d',{willReadFrequently:true});
+const paintings=new Map();
+let paintDirty=false,paintLoading=false,paintToken=0,paintTimer=0;
+const db=new Promise(ok=>{try{const q=indexedDB.open('jannes-fabelwelt',1);q.onupgradeneeded=()=>q.result.createObjectStore('malbilder');q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}catch{ok(null)}});
+const paintingsReady=db.then(d=>d&&new Promise(ok=>{const q=d.transaction('malbilder').objectStore('malbilder').openCursor();q.onsuccess=()=>{const c=q.result;if(!c)return ok();paintings.set(c.key,c.value);c.continue()};q.onerror=()=>ok()}));
+function keepFailed(){$('keepNotice').textContent='Dein Bild kann auf diesem Gerät gerade nicht dauerhaft gespeichert werden. Bitte über „Mein Bild speichern / teilen“ sichern.';$('keepNotice').hidden=false}
+async function storePaint(id,data){const d=await db;if(!d)return keepFailed();try{const t=d.transaction('malbilder','readwrite');t.onabort=t.onerror=keepFailed;const s=t.objectStore('malbilder');data?s.put(data,id):s.delete(id)}catch{keepFailed()}}
+function paintBlank(){const p=new Uint32Array(ctx.getImageData(0,0,900,900).data.buffer);return !p.some(v=>v)}
+function paintChanged(){paintDirty=true;clearTimeout(paintTimer);paintTimer=setTimeout(rememberPaint,300)}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')rememberPaint()});
+addEventListener('pagehide',()=>rememberPaint());
+const voices=()=>('speechSynthesis' in window?speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('de')&&v.localService):[]);
+let activeUtterance=null;
+function stopReading(){if('speechSynthesis' in window)speechSynthesis.cancel();activeUtterance=null;$('read').textContent='🔊 Vorlesen';$('read').setAttribute('aria-pressed','false')}
+function voiceRead(){if(!('speechSynthesis'in window)){voiceStatus('Vorlesen ist in diesem Browser nicht verfügbar.');return}if(speechSynthesis.speaking){stopReading();return}const v=voices()[0];const d=creatures[chosen];const u=new SpeechSynthesisUtterance(d.name+'. '+danger[d.danger]+'. '+labels.map(([,label,key])=>label+': '+d[key]).join(' ')+' '+d.wonder);u.lang='de-DE';if(v)u.voice=v;u.rate=.88;u.onend=()=>{$('read').textContent='🔊 Vorlesen';$('read').setAttribute('aria-pressed','false')};u.onerror=()=>{stopReading();voiceStatus('Das Vorlesen konnte nicht gestartet werden.')};$('voiceNotice').hidden=true;$('read').textContent='■ Vorlesen stoppen';$('read').setAttribute('aria-pressed','true');activeUtterance=u;speechSynthesis.speak(u)}
+function voiceStatus(t){$('voiceNotice').textContent=t;$('voiceNotice').hidden=false}
+function makeButton(text,fn){const b=document.createElement('button');b.textContent=text;b.addEventListener('click',fn);return b}
+function filterList(){return creatures.map((d,i)=>({...d,i})).filter(d=>(group===-1||d.group===group)&&(!favOnly||favorites.has(d.i))&&(!query||d.name.toLocaleLowerCase('de').includes(query)))}
+function renderFilters(){const el=$('filters');el.replaceChildren();[-1,0,1,2,3].forEach(g=>{const b=makeButton('',()=>{group=g;renderFilters();renderGallery();const list=filterList();if(list.length&&!list.some(d=>d.i===chosen))select(list[0].i,false)});b.className='filter'+(group===g?' active':'');b.setAttribute('aria-pressed',String(group===g));const s=document.createElement('span');s.className='symbol';s.textContent=g<0?'📖':groupIcons[g];const t=document.createElement('span');t.textContent=g<0?'Alle Wesen':groups[g];const small=document.createElement('small');small.textContent=(g<0?creatures.length:creatures.filter(d=>d.group===g).length)+' Wesen';t.append(small);b.append(s,t);el.append(b)})}
+function renderGallery(){const el=$('gallery');el.replaceChildren();const list=filterList();$('galleryTitle').textContent=favOnly?'Meine Lieblinge':group<0?'Alle Fabelwesen':groups[group];$('empty').hidden=!!list.length;for(const d of list){const b=makeButton('',()=>select(d.i,true));b.className='creature-card'+(chosen===d.i?' selected':'');b.setAttribute('aria-label',d.name+' '+danger[d.danger]);const t=document.createElement('div');t.className='thumb';t.style.setProperty('--pale',pales[d.group]);const im=new Image();im.src=mode==='color'?d.line:d.color;im.alt='';im.loading='lazy';if(mode==='color'&&paintings.has(d.i)){const p=new Image();p.src=paintings.get(d.i);p.alt='';p.className='painted';t.append(p)}t.append(im);if(favorites.has(d.i)){const heart=document.createElement('span');heart.className='heart-mini';heart.textContent='♥';t.append(heart)}const info=document.createElement('div');info.className='card-info';const st=document.createElement('strong');st.textContent=d.name;const sm=document.createElement('small');const dot=document.createElement('span');dot.className='dot';dot.style.setProperty('--danger',dangerColors[d.danger]);sm.append(dot,document.createTextNode(danger[d.danger]));info.append(st,sm);b.append(t,info);el.append(b)}updateNav()}
+function updateNav(){const list=filterList();const index=list.findIndex(d=>d.i===chosen);$('prev').disabled=index<=0;$('next').disabled=index<0||index>=list.length-1}
+function rememberPaint(){clearTimeout(paintTimer);if(!paintDirty)return;paintDirty=false;const data=paintBlank()?null:canvas.toDataURL('image/png');data?paintings.set(chosen,data):paintings.delete(chosen);storePaint(chosen,data)}
+function renderPaint(){const d=creatures[chosen];$('paintTitle').textContent=d.name;$('outline').src=d.line;ctx.clearRect(0,0,900,900);history=[];updateUndo();paintLoading=true;const token=++paintToken;paintingsReady.then(()=>{if(token!==paintToken)return;const data=paintings.get(chosen);if(!data){paintLoading=false;return}const im=new Image();im.onload=()=>{if(token!==paintToken)return;ctx.drawImage(im,0,0);paintLoading=false};im.onerror=()=>{if(token===paintToken)paintLoading=false};im.src=data})}
+function select(i,scroll){if(mode==='color')rememberPaint();chosen=i;const d=creatures[i];seen.add(i);save('seen',seen);stopReading();$('voiceNotice').hidden=true;
+$('progressText').textContent=seen.size+' von 39 entdeckt';$('progressBar').style.width=(seen.size/39*100)+'%';
+$('heroImg').src=d.color;$('heroImg').alt='Illustration: '+d.name;$('stage').className='stage motion-'+d.motion+(paused?' paused':'');$('stage').style.setProperty('--stage',pales[d.group]);
+$('groupName').textContent=groups[d.group];$('creatureName').textContent=d.name;$('dangerText').textContent=danger[d.danger];$('dangerBadge').style.setProperty('--danger',dangerColors[d.danger]);
+$('favorite').setAttribute('aria-pressed',String(favorites.has(i)));$('favorite').textContent=favorites.has(i)?'♥':'♡';
+$('facts').replaceChildren();for(const [icon,label,key] of labels){const f=document.createElement('div');f.className='fact';const ic=document.createElement('div');ic.className='fact-icon';ic.setAttribute('aria-hidden','true');ic.textContent=icon;const w=document.createElement('div');const st=document.createElement('strong');st.textContent=label;const p=document.createElement('p');p.textContent=d[key];w.append(st,p);f.append(ic,w);$('facts').append(f)}
+$('wonderText').textContent=d.wonder;if(mode==='color')renderPaint();renderGallery();if(scroll)(mode==='color'?$('colorPanel'):$('detail')).scrollIntoView({behavior:paused?'auto':'smooth',block:'start'})}
+function setMode(m){if(mode==='color')rememberPaint();mode=m;$('discoverPanel').hidden=m!=='discover';$('colorPanel').hidden=m!=='color';$('discoverTab').classList.toggle('active',m==='discover');$('colorTab').classList.toggle('active',m==='color');$('discoverTab').setAttribute('aria-pressed',String(m==='discover'));$('colorTab').setAttribute('aria-pressed',String(m==='color'));if(m==='color'){stopReading();renderPaint()}renderGallery()}
+$('discoverTab').onclick=()=>setMode('discover');$('colorTab').onclick=()=>setMode('color');$('openColor').onclick=()=>{setMode('color');$('colorPanel').scrollIntoView({behavior:paused?'auto':'smooth'})};
+$('favorite').onclick=()=>{favorites.has(chosen)?favorites.delete(chosen):favorites.add(chosen);save('favorites',favorites);select(chosen,false)};
+$('favoritesOnly').onclick=()=>{favOnly=!favOnly;$('favoritesOnly').setAttribute('aria-pressed',String(favOnly));renderGallery()};
+$('search').oninput=e=>{query=e.target.value.trim().toLocaleLowerCase('de');renderGallery()};
+$('prev').onclick=()=>{const l=filterList();const i=l.findIndex(d=>d.i===chosen);if(i>0)select(l[i-1].i,true)};
+$('next').onclick=()=>{const l=filterList();const i=l.findIndex(d=>d.i===chosen);if(i>=0&&i<l.length-1)select(l[i+1].i,true)};
+$('greet').onclick=()=>{if(paused)return;$('stage').classList.remove('greet');void $('stage').offsetWidth;$('stage').classList.add('greet');$('greet').textContent='✦ Hallo, Janne!';setTimeout(()=>{$('stage').classList.remove('greet');$('greet').textContent='✦ Hallo sagen!'},900)};
+$('read').onclick=voiceRead;
+function updateMotion(){$('stage').classList.toggle('paused',paused);$('motionToggle').setAttribute('aria-pressed',String(paused));$('motionToggle').textContent=paused?'Bewegung starten':'Bewegung pausieren';$('greet').disabled=paused}
+$('motionToggle').onclick=()=>{paused=!paused;updateMotion()};
+const palette=['#f18bac','#ea5861','#f5a657','#f7da5e','#91c967','#318f67','#67c6d5','#4a85d5','#8c76c8','#cf9aee','#945f3c','#292e42'];
+const names=['Rosa','Rot','Orange','Gelb','Hellgrün','Grün','Türkis','Blau','Lila','Lavendel','Braun','Dunkelblau'];
+palette.forEach((v,i)=>{const b=makeButton('',()=>{color=v;erasing=false;$('eraser').setAttribute('aria-pressed','false');document.querySelectorAll('.swatch').forEach(x=>x.classList.toggle('chosen',x===b))});b.className='swatch'+(i===0?' chosen':'');b.style.background=v;b.setAttribute('aria-label',names[i]);$('swatches').append(b)});
+$('eraser').onclick=()=>{erasing=!erasing;$('eraser').setAttribute('aria-pressed',String(erasing))};
+function snapshot(){history.push(ctx.getImageData(0,0,900,900));if(history.length>6)history.shift();updateUndo()}
+function updateUndo(){$('undo').disabled=!history.length}
+$('undo').onclick=()=>{if(history.length){ctx.putImageData(history.pop(),0,0);paintChanged()}updateUndo()};
+$('reset').onclick=()=>{if(paintLoading)return;snapshot();ctx.clearRect(0,0,900,900);paintChanged()};
+function point(e){let r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*900/r.width,(e.clientY-r.top)*900/r.height]}
+function line(a,b){ctx.globalCompositeOperation=erasing?'destination-out':'source-over';ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=Number($('brush').value);ctx.lineJoin='round';ctx.lineCap='round';ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0]+.01,b[1]+.01);ctx.stroke();ctx.globalCompositeOperation='source-over'}
+function beginPaint(e){if(painting||paintLoading)return;e.preventDefault();snapshot();painting=true;activePointer=e.pointerId??'touch';last=point(e);line(last,last)}
+function movePaint(e){if(!painting||activePointer!==(e.pointerId??'touch'))return;e.preventDefault();const p=point(e);line(last,p);last=p}
+function finishPaint(e){if(e.pointerId!=null&&activePointer!==e.pointerId)return;if(painting)paintChanged();painting=false;last=null;activePointer=null}
+if('PointerEvent' in window){
+ canvas.addEventListener('pointerdown',e=>{beginPaint(e);try{canvas.setPointerCapture(e.pointerId)}catch{}});
+ canvas.addEventListener('pointermove',movePaint);
+ for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,finishPaint);
+}else{
+ canvas.addEventListener('touchstart',e=>{e.preventDefault();const t=e.changedTouches[0];beginPaint({clientX:t.clientX,clientY:t.clientY,preventDefault:()=>{}})},{passive:false});
+ canvas.addEventListener('touchmove',e=>{e.preventDefault();const t=e.changedTouches[0];movePaint({clientX:t.clientX,clientY:t.clientY,preventDefault:()=>{}})},{passive:false});
+ canvas.addEventListener('touchend',finishPaint);canvas.addEventListener('touchcancel',finishPaint);
+}
+function compose(){const out=document.createElement('canvas');out.width=out.height=900;const p=out.getContext('2d');p.fillStyle='#fff';p.fillRect(0,0,900,900);p.drawImage(canvas,0,0);p.globalCompositeOperation='multiply';p.drawImage($('outline'),0,0,900,900);return out.toDataURL('image/png')}
+function printPicture(src){$('printName').textContent=creatures[chosen].name;const img=$('printImage');img.onload=()=>window.print();img.src=src;if(img.complete){img.onload=null;window.print()}}
+$('printOutline').onclick=()=>printPicture(creatures[chosen].line);$('printBlank').onclick=()=>printPicture(creatures[chosen].line);
+$('printColor').onclick=()=>{if($('outline').complete&&$('outline').naturalWidth)printPicture(compose())};
+function saveNotice(t){$('saveNotice').textContent=t;$('saveNotice').hidden=false}
+$('saveColor').onclick=async()=>{
+ if(!$('outline').complete||!$('outline').naturalWidth){saveNotice('Das Bild lädt noch. Bitte versuche es gleich erneut.');return}
+ const src=compose(),filename=creatures[chosen].name+'-Jannes-Malbild.png';
+ try{
+  const raw=atob(src.split(',')[1]);const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));
+  const file=new File([bytes],filename,{type:'image/png'});
+  if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){
+   try{await navigator.share({files:[file],title:'Jannes Malbild'});saveNotice('Bild geteilt.');return}catch(err){if(err.name==='AbortError')return}
+  }
+  const url=URL.createObjectURL(file),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),20000);
+  saveNotice('Das Bild wurde zum Download angeboten.');
+ }catch(err){saveNotice('Das Bild konnte nicht gespeichert werden. Versuche „Mein Bild drucken“.')}
+};
+renderFilters();select(chosen,false);updateMotion();updateUndo();
+paintingsReady.then(()=>{if(mode==='color')renderGallery()});
+navigator.storage?.persist?.().catch(()=>{});
+// Installationshinweis
+const isApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let installEvent=null,installHidden=false;try{installHidden=localStorage.getItem('jannes-fabelwelt-install')==='zu'}catch{}
+function showInstall(t){if(isApp||installHidden)return;$('installText').textContent=t;$('installGo').hidden=!installEvent;$('install').hidden=false}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;showInstall('Die Fabelwelt als App auf den Startbildschirm legen?')});
+addEventListener('appinstalled',()=>{$('install').hidden=true});
+$('installGo').onclick=async()=>{if(!installEvent)return;const e=installEvent;installEvent=null;$('install').hidden=true;await e.prompt()};
+$('installClose').onclick=()=>{installHidden=true;$('install').hidden=true;try{localStorage.setItem('jannes-fabelwelt-install','zu')}catch{}};
+if(isIOS)showInstall('Als App nutzen: in Safari auf Teilen tippen, dann „Zum Home-Bildschirm“.');
+if('serviceWorker' in navigator&&isSecureContext){
+ const status=$('offlineStatus');
+ navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{status.textContent='Die Fabelwelt wurde für die Offline-Nutzung vorbereitet. Das Gerät kann die gespeicherten Dateien später entfernen.'}).catch(()=>{status.textContent='Offline-Speichern ist hier nicht verfügbar. Online kannst du die Fabelwelt weiter nutzen.'});
+}else $('offlineStatus').textContent='Offline-Speichern ist in dieser Ansicht nicht verfügbar.';
+
+</script>
+</body></html>
