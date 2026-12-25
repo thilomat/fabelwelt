@@ -9,6 +9,14 @@ Web-App für iPhone, iPad und Android: 135 Fabelwesen aus aller Welt entdecken, 
 3. **Settings > Pages** öffnen, bei *Source* „Deploy from a branch“ wählen, bei *Branch* `main` und `/ (root)`, dann **Save**.
 4. Nach ein paar Minuten steht dort die Adresse, etwa `https://NAME.github.io/fabelwelt/`.
 
+## Neu in Version 3.0
+- 135 individuell aus den Farbillustrationen abgeleitete Paletten, zusätzliche freie Farbwahl und Pipette im Original.
+- Drei Ansichten im Malatelier: eigenes Bild, Vergleich und Original; auf schmalen Geräten wird der Vergleich gestapelt.
+- Jede Figur besitzt eine sanfte Geschichte ab etwa 4 Jahren und eine erweiterte Fassung ab etwa 7 Jahren, optional per Browserstimme vorlesbar.
+- Die zweite Stufe ergänzt Handlung, kulturellen Hintergrund und Verständnisfragen. Die Elterninformationen trennen freie Fabeln, adaptierte Überlieferung und dokumentierte Quellen.
+- Alle Daten sind im HTML enthalten, damit die App auch bei einem Cache-Wechsel funktioniert. Die gleichen Daten sind zusätzlich in stories.json für die Weiterentwicklung enthalten.
+- Die bestehende Malbild-Datenbank sowie Favoriten und Fortschritte werden nicht umbenannt.
+
 ## Neu in Version 2.0
 
 - 96 zusätzliche niedliche Wesen, insgesamt 135 Farbillustrationen und 135 Malvorlagen.
@@ -26,4 +34,4 @@ Beim ersten Öffnen kurz online bleiben, bis alles geladen ist (rund 22 MB). Dan
 ## Gut zu wissen
 
 - Malbilder, Lieblinge und Entdeckungen liegen nur auf dem jeweiligen Gerät. Beim Löschen der App gehen sie verloren.
-- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v3` > `mobile-v4`), damit die Handys die neuen Dateien laden.
+- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v4` > `mobile-v5`), damit die Handys die neuen Dateien laden.
