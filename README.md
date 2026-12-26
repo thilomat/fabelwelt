@@ -9,6 +9,12 @@ Web-App für iPhone, iPad und Android: 135 Fabelwesen aus aller Welt entdecken, 
 3. **Settings > Pages** öffnen, bei *Source* „Deploy from a branch“ wählen, bei *Branch* `main` und `/ (root)`, dann **Save**.
 4. Nach ein paar Minuten steht dort die Adresse, etwa `https://NAME.github.io/fabelwelt/`.
 
+## Neu in Version 3.1
+- Alle 135 Geschichten wurden zu eigenständigen, behutsamen Gute-Nacht-Geschichten mit etwa zwei Minuten Vorlesezeit erweitert. Ab 7 Jahren erscheint ein zusätzlicher Absatz (Handlung oder Hintergrund).
+- Steckbrief und Geschichte haben unabhängige Starttasten. Die Geschichte startet nie automatisch. Beim Erzählen stehen Pause, Fortsetzen und Stoppen sowie eine Abschnittsanzeige zur Verfügung.
+- Das Vorlesen nutzt die deutsche Systemstimme des Browsers bzw. Geräts. Je nach Gerät und installierter Stimme kann es offline verfügbar sein. Beim Fortsetzen wird der aktuelle kurze Satzabschnitt wiederholt.
+- Farben, Illustrationen, Malbilder, Favoriten und gespeicherter Fortschritt bleiben unverändert.
+
 ## Neu in Version 3.0
 - 135 individuell aus den Farbillustrationen abgeleitete Paletten, zusätzliche freie Farbwahl und Pipette im Original.
 - Drei Ansichten im Malatelier: eigenes Bild, Vergleich und Original; auf schmalen Geräten wird der Vergleich gestapelt.
@@ -34,4 +40,4 @@ Beim ersten Öffnen kurz online bleiben, bis alles geladen ist (rund 22 MB). Dan
 ## Gut zu wissen
 
 - Malbilder, Lieblinge und Entdeckungen liegen nur auf dem jeweiligen Gerät. Beim Löschen der App gehen sie verloren.
-- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v4` > `mobile-v5`), damit die Handys die neuen Dateien laden.
+- Wer Bilder austauscht, erhöht in `sw.js` die Versionsnummer (`mobile-v5` > `mobile-v6`), damit die Handys die neuen Dateien laden.
